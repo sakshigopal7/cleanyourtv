@@ -1,9 +1,136 @@
 {
   "count": 30,
-  "generated_at": "2026-11-28T06:57:20.694975+08:00",
+  "generated_at": "2026-11-29T09:28:25.189174+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
+      "first_seen": "2026-11-29",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "imdb_id": "tt15006566",
+      "language": "fr",
+      "last_seen": "2026-11-29",
+      "media_type": "movie",
+      "overview": "Antoine and Olga, a French couple, have been living in a small village in Galicia for a long time. They practice eco-responsible agriculture and restore abandoned houses to facilitate repopulation. Everything should be idyllic except for their opposition to a wind turbine project that creates a serious conflict with their neighbors. The tension will rise to the point of irreparability.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4086395098169797/",
+      "poster_path": "/ytWMRYLlusyzMFFjyuFRY1liteR.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ytWMRYLlusyzMFFjyuFRY1liteR.jpg",
+      "title": "The Beasts",
+      "tmdb_id": 848685,
+      "tmdb_type": "movie",
+      "year": 2022
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/dHnki2Dh6lbOtfksrh8H5lg08f5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/dHnki2Dh6lbOtfksrh8H5lg08f5.jpg",
+      "first_seen": "2026-11-29",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Comedy"
+      ],
+      "imdb_id": "tt3011894",
+      "language": "es",
+      "last_seen": "2026-11-29",
+      "media_type": "movie",
+      "overview": "Injustice and the demands of the world can cause stress for many people. Some of them, however, explode. This includes a waitress serving a grouchy loan shark, an altercation between two motorists, an ill-fated wedding reception, and a wealthy businessman who tries to buy his family out of trouble.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4086280901514550/",
+      "poster_path": "/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg",
+      "title": "Wild Tales",
+      "tmdb_id": 265195,
+      "tmdb_type": "movie",
+      "year": 2014
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/7ZvPnE2ndqL1FjzXBqDad6J8nNs.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7ZvPnE2ndqL1FjzXBqDad6J8nNs.jpg",
+      "first_seen": "2026-11-29",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": "tt31465096",
+      "language": "hi",
+      "last_seen": "2026-11-29",
+      "media_type": "movie",
+      "overview": "On the bustling streets of Mumbai, Rani and Jaydeep, reunited after ten years, rekindle their bittersweet school romance. Their love faces a major challenge as Jaydeep battles a life-threatening health crisis, pushing Rani into a desperate search for a kidney transplant. Amid uncertainty and emotional turmoil, their bond deepens and inspires hope and resilience. Their courage and love prove that miracles can happen even in the face of the impossible.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4086220404853933/",
+      "poster_path": "/6ppYof6zNdQimyEwhj2oaRBEiS0.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/6ppYof6zNdQimyEwhj2oaRBEiS0.jpg",
+      "title": "Courage",
+      "tmdb_id": 1425798,
+      "tmdb_type": "movie",
+      "year": 2025
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/eryhpwnyvEWnsDapQ9jwbam8itA.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/eryhpwnyvEWnsDapQ9jwbam8itA.jpg",
+      "first_seen": "2026-11-29",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": "tt2356180",
+      "language": "hi",
+      "last_seen": "2026-11-29",
+      "media_type": "movie",
+      "overview": "The true story of the \"Flying Sikh\" world champion runner and Olympian Milkha Singh who overcame the massacre of his family, civil war during the India-Pakistan partition, and homelessness to become one of India's most iconic athletes.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4085856004890373/",
+      "poster_path": "/bXywc0CEzS1fIshPWWi4V8A58U3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bXywc0CEzS1fIshPWWi4V8A58U3.jpg",
+      "title": "Bhaag Milkha Bhaag",
+      "tmdb_id": 206324,
+      "tmdb_type": "movie",
+      "year": 2013
+    },
     {
       "availability": [
         {
@@ -1028,141 +1155,6 @@
       "tmdb_id": 1050981,
       "tmdb_type": "movie",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81437051?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "newonnetflix_info",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-      "first_seen": "2026-11-15",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Crime"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-11-16",
-      "media_type": "tv",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4062350660574241/",
-      "poster_path": "/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/tw3tzfXaSpmUZIB8ZNqNEGzMBCy.jpg",
-      "title": "The Gentlemen",
-      "tmdb_id": 236235,
-      "tmdb_type": "tv",
-      "year": 2024
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81720671?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "tmdb_homepage",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81720671?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "tmdb_homepage",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/69XNjGvcopgPz9Hte0ny1Swk2vW.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/69XNjGvcopgPz9Hte0ny1Swk2vW.jpg",
-      "first_seen": "2026-11-16",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "imdb_id": null,
-      "language": "de",
-      "last_seen": "2026-11-16",
-      "media_type": "tv",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4062280547247919/",
-      "poster_path": "/dkLTaC44QqnCAgzCf180TxMmmG5.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/dkLTaC44QqnCAgzCf180TxMmmG5.jpg",
-      "title": "Die Falle",
-      "tmdb_id": 283371,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83018004?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "metacritic_netflix_id",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/8mdZuwDtyhidCrb7ffsfl0FLeoN.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/8mdZuwDtyhidCrb7ffsfl0FLeoN.jpg",
-      "first_seen": "2026-11-15",
-      "genres": [
-        "Documentary"
-      ],
-      "imdb_id": "tt41593493",
-      "language": "en",
-      "last_seen": "2026-11-16",
-      "media_type": "movie",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4062005240608783/",
-      "poster_path": "/ziyEHM0P1TgvhVXIqqguoMAD0TJ.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/ziyEHM0P1TgvhVXIqqguoMAD0TJ.jpg",
-      "title": "Avedon",
-      "tmdb_id": 1666787,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81682935?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "flixpatrol_netflix_id",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "first_seen": "2026-11-14",
-      "genres": [
-        "Action & Adventure",
-        "Drama",
-        "Mystery",
-        "Crime"
-      ],
-      "imdb_id": "tt27995113",
-      "language": "en",
-      "last_seen": "2026-11-19",
-      "media_type": "tv",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4059952704147370/",
-      "poster_path": "/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
-      "title": "Black Doves",
-      "tmdb_id": 225385,
-      "tmdb_type": "tv",
-      "year": 2024
     }
   ]
 }
