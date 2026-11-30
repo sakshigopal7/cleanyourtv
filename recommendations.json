@@ -1,9 +1,86 @@
 {
   "count": 30,
-  "generated_at": "2026-11-29T09:28:25.189174+08:00",
+  "generated_at": "2026-11-30T09:27:07.028774+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81682935?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81682935?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
+      "first_seen": "2026-11-30",
+      "genres": [
+        "Action & Adventure",
+        "Drama",
+        "Mystery",
+        "Crime"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-11-30",
+      "media_type": "tv",
+      "overview": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4088067731335867/",
+      "poster_path": "/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+      "title": "Black Doves",
+      "tmdb_id": 225385,
+      "tmdb_type": "tv",
+      "year": 2024
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
+      "first_seen": "2026-11-30",
+      "genres": [
+        "Action",
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
+      "imdb_id": "tt2012616",
+      "language": "en",
+      "last_seen": "2026-11-30",
+      "media_type": "movie",
+      "overview": "In 1970s Detroit, John Miller falls for a local gangster's girl and lands in prison for a crime he didn't commit. With his life ruined, Miller plots revenge against the man who took his girl away.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4088066584669315/",
+      "poster_path": "/rKws4iqKhrzWHVLHnwtMnCpEHhF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rKws4iqKhrzWHVLHnwtMnCpEHhF.jpg",
+      "title": "Motor City",
+      "tmdb_id": 87513,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1092,69 +1169,6 @@
       "tmdb_id": 203857,
       "tmdb_type": "tv",
       "year": 2023
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83064751?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "flixpatrol_netflix_id",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
-      "first_seen": "2026-11-16",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Action"
-      ],
-      "imdb_id": null,
-      "language": "ta",
-      "last_seen": "2026-11-20",
-      "media_type": "movie",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4063544090454898/",
-      "poster_path": "/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
-      "title": "Baththa",
-      "tmdb_id": 1515692,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Apple TV",
-          "provider_url": "https://tv.apple.com/us/movie/being-heumann/umc.cmc.5gf63v7zj97yiozkpj26lpy55",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "apple_tv_official_link",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-      "first_seen": "2026-11-16",
-      "genres": [
-        "Drama",
-        "History"
-      ],
-      "imdb_id": "tt15095848",
-      "language": "en",
-      "last_seen": "2026-11-16",
-      "media_type": "movie",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4062439543898686/",
-      "poster_path": "/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/ouGH1PS0xjDyfTQOhppn7QzJqQZ.jpg",
-      "title": "Being Heumann",
-      "tmdb_id": 1050981,
-      "tmdb_type": "movie",
-      "year": 2026
     }
   ]
 }
