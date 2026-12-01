@@ -1,7 +1,20 @@
 {
-  "notes": "Verified screening in Singapore on 2026-11-30 via Shaw / Golden Village Singapore listings.",
+  "notes": "Verified screening in Singapore on 2026-12-01 via Shaw / Golden Village Singapore listings.",
   "source": "reviewer-collective",
   "titles": [
+    {
+      "genres": [
+        "Documentary"
+      ],
+      "language": "English",
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "rating": 8.4,
+      "runtime_minutes": 175,
+      "title": "You Can See Everything",
+      "tmdb_id": 1765072,
+      "year": 2026
+    },
     {
       "genres": [
         "Romance",
@@ -16,21 +29,8 @@
       "title": "Yeh Prem Mol Liya",
       "tmdb_id": 1209723,
       "year": 2026
-    },
-    {
-      "genres": [
-        "Documentary"
-      ],
-      "language": "English",
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "rating": 8.5,
-      "runtime_minutes": 175,
-      "title": "You Can See Everything",
-      "tmdb_id": 1765072,
-      "year": 2026
     }
   ],
-  "verified_on": "2026-11-30",
+  "verified_on": "2026-12-01",
   "verified_via": "Shaw / Golden Village Singapore listings"
 }
