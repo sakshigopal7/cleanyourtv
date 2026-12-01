@@ -1,9 +1,133 @@
 {
   "count": 30,
-  "generated_at": "2026-11-30T09:27:07.028774+08:00",
+  "generated_at": "2026-12-01T09:30:59.775169+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83074116?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83074116?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "first_seen": "2026-12-01",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "imdb_id": "tt27050858",
+      "language": "hi",
+      "last_seen": "2026-12-01",
+      "media_type": "movie",
+      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4089724794503494/",
+      "poster_path": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "title": "Drishyam: The Conclusion",
+      "tmdb_id": 1269325,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/80994082?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/80994082?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "first_seen": "2026-12-01",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdb_id": null,
+      "language": "fr",
+      "last_seen": "2026-12-01",
+      "media_type": "tv",
+      "overview": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4089573511185289/",
+      "poster_path": "/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
+      "title": "Lupin",
+      "tmdb_id": 96677,
+      "tmdb_type": "tv",
+      "year": 2021
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83064751?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83064751?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
+      "first_seen": "2026-12-01",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "imdb_id": "tt44090278",
+      "language": "ta",
+      "last_seen": "2026-12-01",
+      "media_type": "movie",
+      "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4088756584600315/",
+      "poster_path": "/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
+      "title": "Baththa",
+      "tmdb_id": 1515692,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1049,126 +1173,6 @@
       "tmdb_id": 296206,
       "tmdb_type": "tv",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/70107406?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_movies_info",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/70107406?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_movies_info",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/8urrLPW6HFaIuRhJ1G3iQ7usEo7.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/8urrLPW6HFaIuRhJ1G3iQ7usEo7.jpg",
-      "first_seen": "2026-11-17",
-      "genres": [
-        "Comedy",
-        "Fantasy"
-      ],
-      "imdb_id": "tt0974661",
-      "language": "en",
-      "last_seen": "2026-11-17",
-      "media_type": "movie",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4064781696997804/",
-      "poster_path": "/yEcfFXEWpuXcfsR9nKESVCFneqV.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/yEcfFXEWpuXcfsR9nKESVCFneqV.jpg",
-      "title": "17 Again",
-      "tmdb_id": 16996,
-      "tmdb_type": "movie",
-      "year": 2009
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80118002?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "flixpatrol_netflix_id",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80118002?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "flixpatrol_netflix_id",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/1y4krc1zQf1R7qXiioHZsg9EsBw.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/1y4krc1zQf1R7qXiioHZsg9EsBw.jpg",
-      "first_seen": "2026-11-17",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdb_id": "tt4434004",
-      "language": "hi",
-      "last_seen": "2026-11-20",
-      "media_type": "movie",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4064747837001190/",
-      "poster_path": "/c7BXGhHwvK1AfDCmfPTtw5LsuIU.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/c7BXGhHwvK1AfDCmfPTtw5LsuIU.jpg",
-      "title": "Udta Punjab",
-      "tmdb_id": 398535,
-      "tmdb_type": "movie",
-      "year": 2016
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81288983?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "tmdb_homepage",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81288983?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "tmdb_homepage",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/hzznrBI07C2chXivlLYvEmQESP7.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/hzznrBI07C2chXivlLYvEmQESP7.jpg",
-      "first_seen": "2026-11-17",
-      "genres": [
-        "Drama",
-        "War & Politics"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-11-17",
-      "media_type": "tv",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4063925993750041/",
-      "poster_path": "/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
-      "title": "The Diplomat",
-      "tmdb_id": 203857,
-      "tmdb_type": "tv",
-      "year": 2023
     }
   ]
 }
