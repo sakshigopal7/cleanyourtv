@@ -1,7 +1,21 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-01 via Shaw / Golden Village Singapore listings.",
+  "notes": "Verified screening in Singapore on 2026-12-02 via Shaw / Golden Village Singapore listings.",
   "source": "reviewer-collective",
   "titles": [
+    {
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "language": "English",
+      "overview": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
+      "poster_path": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
+      "rating": 8.4,
+      "runtime_minutes": 128,
+      "title": "I Play Rocky",
+      "tmdb_id": 1286656,
+      "year": 2026
+    },
     {
       "genres": [
         "Documentary"
@@ -14,23 +28,8 @@
       "title": "You Can See Everything",
       "tmdb_id": 1765072,
       "year": 2026
-    },
-    {
-      "genres": [
-        "Romance",
-        "Family",
-        "Drama"
-      ],
-      "language": "Hindi",
-      "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
-      "poster_path": "/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
-      "rating": 1.0,
-      "runtime_minutes": 173,
-      "title": "Yeh Prem Mol Liya",
-      "tmdb_id": 1209723,
-      "year": 2026
     }
   ],
-  "verified_on": "2026-12-01",
+  "verified_on": "2026-12-02",
   "verified_via": "Shaw / Golden Village Singapore listings"
 }
