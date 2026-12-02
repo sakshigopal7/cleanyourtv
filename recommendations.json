@@ -1,9 +1,50 @@
 {
   "count": 30,
-  "generated_at": "2026-12-01T09:30:59.775169+08:00",
+  "generated_at": "2026-12-02T09:24:22.650057+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82013700?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82013700?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "first_seen": "2026-12-02",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-02",
+      "media_type": "tv",
+      "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4090318634444110/",
+      "poster_path": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+      "title": "The Hunting Wives",
+      "tmdb_id": 244447,
+      "tmdb_type": "tv",
+      "year": 2025
+    },
     {
       "availability": [
         {
@@ -34,7 +75,7 @@
       ],
       "imdb_id": "tt27050858",
       "language": "hi",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "media_type": "movie",
       "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4089724794503494/",
@@ -625,7 +666,7 @@
       ],
       "imdb_id": null,
       "language": "en",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-02",
       "media_type": "tv",
       "overview": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4082301198579187/",
@@ -1130,48 +1171,6 @@
       "title": "Pradhama Drishtiya Kuttakkar",
       "tmdb_id": 1544847,
       "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82682338?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_tudum_top10_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82682338?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_tudum_top10_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/g1LJLlmWP74zv9yXKEXm7g9p10O.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/g1LJLlmWP74zv9yXKEXm7g9p10O.jpg",
-      "first_seen": "2026-11-18",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "ko",
-      "last_seen": "2026-11-18",
-      "media_type": "tv",
-      "overview": "When an unassuming dad's daughter goes missing, he dusts off his old black-ops skills to track her down — only to attract the wrong kind of attention.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4065593496916624/",
-      "poster_path": "/mxa7YxVln3Rwnd2Va82PoclTznj.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/mxa7YxVln3Rwnd2Va82PoclTznj.jpg",
-      "title": "Agent Kim Reactivated",
-      "tmdb_id": 296206,
-      "tmdb_type": "tv",
       "year": 2026
     }
   ]
