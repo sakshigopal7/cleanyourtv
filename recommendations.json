@@ -1,9 +1,124 @@
 {
   "count": 30,
-  "generated_at": "2026-12-02T09:24:22.650057+08:00",
+  "generated_at": "2026-12-03T09:26:26.697114+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82813021?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82813021?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
+      "first_seen": "2026-12-03",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "imdb_id": "tt39139925",
+      "language": "hi",
+      "last_seen": "2026-12-03",
+      "media_type": "movie",
+      "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4092258797583427/",
+      "poster_path": "/8AmKiSJCeQOze0YEW9LfVnGm9bp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8AmKiSJCeQOze0YEW9LfVnGm9bp.jpg",
+      "title": "Dhurandhar: The Revenge",
+      "tmdb_id": 1582770,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/mjs5uEsujBVXu97I5eb5r6nLX0O.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mjs5uEsujBVXu97I5eb5r6nLX0O.jpg",
+      "first_seen": "2026-12-03",
+      "genres": [
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "imdb_id": "tt0084532",
+      "language": "hi",
+      "last_seen": "2026-12-03",
+      "media_type": "movie",
+      "overview": "Manorama, the daughter of a rich, orthodox family is married off, leaving her childhood friend Deodhar and his secret love for her, in despair. When tragedy befalls her, and traditions seem unfair, Deodhar must fight for what's right.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4091696714306302/",
+      "poster_path": "/yseczqtwaxYNknHFNDyUzQ8awAh.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/yseczqtwaxYNknHFNDyUzQ8awAh.jpg",
+      "title": "Prem Rog",
+      "tmdb_id": 81253,
+      "tmdb_type": "movie",
+      "year": 1982
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82980714?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82980714?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/juUyC5Ku9oWOjSskvE0MVmeaUAD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/juUyC5Ku9oWOjSskvE0MVmeaUAD.jpg",
+      "first_seen": "2026-12-03",
+      "genres": [
+        "Documentary"
+      ],
+      "imdb_id": "tt39646510",
+      "language": "en",
+      "last_seen": "2026-12-03",
+      "media_type": "movie",
+      "overview": "A cherished drive-thru worker receives the day's proceeds as her going-away gift when the community queues up to bid her farewell on her last day in Gainesville.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4091695510973089/",
+      "poster_path": "/ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg",
+      "title": "One Last Order",
+      "tmdb_id": 1655112,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1045,131 +1160,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
       "title": "Never Surrender",
       "tmdb_id": 1616687,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83120594?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83120594?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
-      "first_seen": "2026-11-20",
-      "genres": [
-        "Comedy",
-        "Documentary"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-11-20",
-      "media_type": "tv",
-      "overview": "Philomena Cunk asks experts all of the hard-hitting questions about the history of cinema, from the invention of the camera, to the New Wave filmmakers of the 60s, right up to the entrance of CGI and what the future of AI holds. Cunk will attempt to demystify it all while sitting in lumpy seats with stale popcorn, asking herself where did cinema come from? And why? What does it want? And why can't it tell us?",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4067835276692446/",
-      "poster_path": "/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
-      "title": "Cunk on Cinema",
-      "tmdb_id": 335981,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82023389?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82023389?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/jM5dhDrpRiVxuzcvAEeHhcAKt50.jpg",
-      "first_seen": "2026-11-19",
-      "genres": [
-        "Crime",
-        "Mystery",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "es",
-      "last_seen": "2026-11-19",
-      "media_type": "tv",
-      "overview": "In Pazos, Irene is brutally attacked, and Civil Guard sergeant Elías suspects her husband Aniceto, racing against time to uncover the truth before it’s too late.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4065870946888879/",
-      "poster_path": "/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/pk7ewQL2vAxtit0YmDEURmAInS9.jpg",
-      "title": "Murder in Galicia",
-      "tmdb_id": 303182,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83197640?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_tudum_top10_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83197640?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_tudum_top10_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/zmfUqsFcQs6BjLJStofM5MD2l7L.jpg",
-      "first_seen": "2026-11-18",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Mystery"
-      ],
-      "imdb_id": "tt38265603",
-      "language": "ml",
-      "last_seen": "2026-11-19",
-      "media_type": "movie",
-      "overview": "After her husband's tragic death, Aleena joins the police force through a compassionate appointment. What begins as a quiet new chapter soon turns into a high-stakes battle of wits and courage, testing everything she believes about justice, loyalty, and herself.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4065910606884913/",
-      "poster_path": "/yJ78kbekUBZMcxla1lXABI9o2wL.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/yJ78kbekUBZMcxla1lXABI9o2wL.jpg",
-      "title": "Pradhama Drishtiya Kuttakkar",
-      "tmdb_id": 1544847,
       "tmdb_type": "movie",
       "year": 2026
     }
