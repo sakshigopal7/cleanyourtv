@@ -1,9 +1,131 @@
 {
   "count": 30,
-  "generated_at": "2026-12-03T09:26:26.697114+08:00",
+  "generated_at": "2026-12-04T09:27:35.102665+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/80158042?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/80158042?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/d2plahqbICvNTAvhk2lM0HojJGG.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/d2plahqbICvNTAvhk2lM0HojJGG.jpg",
+      "first_seen": "2026-12-04",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdb_id": "tt5946128",
+      "language": "hi",
+      "last_seen": "2026-12-04",
+      "media_type": "movie",
+      "overview": "Kaira, a young girl, faces problems in her relationships. She meets Dr Jehangir, who helps her resolve her issues with her parents and get a new perspective on life, which leads to her following her passion and an improvement in her love life.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4094052494070724/",
+      "poster_path": "/oUg0N2isgZ5rrxdXnsemcKolfKZ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/oUg0N2isgZ5rrxdXnsemcKolfKZ.jpg",
+      "title": "Dear Zindagi",
+      "tmdb_id": 413543,
+      "tmdb_type": "movie",
+      "year": 2016
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/70155573?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/70155573?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/xF4zSVyrOBO60Lwu2wDN0dBjEgk.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/xF4zSVyrOBO60Lwu2wDN0dBjEgk.jpg",
+      "first_seen": "2026-12-04",
+      "genres": [
+        "Comedy"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-04",
+      "media_type": "tv",
+      "overview": "Life’s good for deliveryman Doug Heffernan, until his newly widowed father-in-law, Arthur, moves in with him and his wife Carrie. Doug is no longer the king of his domain, and instead of having a big screen television in his recently renovated basement, he now has a crazy old man.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4093382180804422/",
+      "poster_path": "/vXs300Yvjy4Kr0iHgBtajHkYbAt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vXs300Yvjy4Kr0iHgBtajHkYbAt.jpg",
+      "title": "The King of Queens",
+      "tmdb_id": 4238,
+      "tmdb_type": "tv",
+      "year": 1998
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
+      "first_seen": "2026-12-04",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "hi",
+      "last_seen": "2026-12-04",
+      "media_type": "tv",
+      "overview": "Panchayat is a comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh. Stuck between crazy villagers and a difficult village lifestyle Abhishek starts his job with the sole motivation of getting out of there as soon as possible, for which he even prepares for CAT.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4093139300828710/",
+      "poster_path": "/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
+      "title": "Panchayat",
+      "tmdb_id": 101352,
+      "tmdb_type": "tv",
+      "year": 2020
+    },
     {
       "availability": [
         {
@@ -1038,130 +1160,6 @@
       "tmdb_id": 68890,
       "tmdb_type": "tv",
       "year": 2017
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82106490?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "tmdb_homepage",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82106490?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "tmdb_homepage",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-      "first_seen": "2026-11-21",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": "tt37803364",
-      "language": "ko",
-      "last_seen": "2026-11-21",
-      "media_type": "movie",
-      "overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4069779876497986/",
-      "poster_path": "/1ERGPNiKtnEcsvJS1ywsmqmcIDO.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/1ERGPNiKtnEcsvJS1ywsmqmcIDO.jpg",
-      "title": "Possible Love",
-      "tmdb_id": 1483525,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/70259085?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/70259085?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/5faqsJ8TMT0IhkZ1xgD6PEWm8xm.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5faqsJ8TMT0IhkZ1xgD6PEWm8xm.jpg",
-      "first_seen": "2026-11-20",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "imdb_id": "tt2181931",
-      "language": "hi",
-      "last_seen": "2026-11-20",
-      "media_type": "movie",
-      "overview": "In the United States for the first time, an Indian housewife with a limited command of English turns Manhattan into her personal language school.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4068146559994651/",
-      "poster_path": "/ccEVR8sf18psGH5daio9y7OGu93.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/ccEVR8sf18psGH5daio9y7OGu93.jpg",
-      "title": "English Vinglish",
-      "tmdb_id": 118628,
-      "tmdb_type": "movie",
-      "year": 2012
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81996126?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81996126?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
-      "first_seen": "2026-11-20",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "imdb_id": "tt39370926",
-      "language": "id",
-      "last_seen": "2026-11-28",
-      "media_type": "movie",
-      "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4068119386664035/",
-      "poster_path": "/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-      "title": "Never Surrender",
-      "tmdb_id": 1616687,
-      "tmdb_type": "movie",
-      "year": 2026
     }
   ]
 }
