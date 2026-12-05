@@ -1,9 +1,251 @@
 {
   "count": 30,
-  "generated_at": "2026-12-04T09:27:35.102665+08:00",
+  "generated_at": "2026-12-05T09:38:06.978118+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81708404?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81708404?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/4CtOMphAmfHJ6cztlAYjkdStkHP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/4CtOMphAmfHJ6cztlAYjkdStkHP.jpg",
+      "first_seen": "2026-12-05",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-05",
+      "media_type": "tv",
+      "overview": "As drugs flood the streets of '90s Britain, a team of civil servants is thrust undercover to topple the gangs behind it.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4095637400578900/",
+      "poster_path": "/eYYTgBtsvvA3fC1feyvoqv0G9Gl.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/eYYTgBtsvvA3fC1feyvoqv0G9Gl.jpg",
+      "title": "Legends",
+      "tmdb_id": 262280,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81446288?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81446288?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "first_seen": "2026-12-05",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-05",
+      "media_type": "tv",
+      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4095247267284580/",
+      "poster_path": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "title": "FROM",
+      "tmdb_id": 124364,
+      "tmdb_type": "tv",
+      "year": 2022
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81696435?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81696435?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "first_seen": "2026-12-05",
+      "genres": [
+        "War & Politics",
+        "Drama",
+        "Crime"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-05",
+      "media_type": "tv",
+      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4095001090642531/",
+      "poster_path": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "title": "Trinity",
+      "tmdb_id": 294607,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "first_seen": "2026-12-05",
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-05",
+      "media_type": "tv",
+      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4094858067323500/",
+      "poster_path": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "title": "The Lord of the Rings: The Rings of Power",
+      "tmdb_id": 84773,
+      "tmdb_type": "tv",
+      "year": 2022
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/60031202?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/dewZeUnewFAZfia3rwGkx6c8kvM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/dewZeUnewFAZfia3rwGkx6c8kvM.jpg",
+      "first_seen": "2026-12-05",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime",
+        "Thriller"
+      ],
+      "imdb_id": "tt0325805",
+      "language": "en",
+      "last_seen": "2026-12-05",
+      "media_type": "movie",
+      "overview": "A phobic con artist and his protege are on the verge of pulling off a lucrative swindle when the con artist's teenage daughter arrives unexpectedly.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4094676514008322/",
+      "poster_path": "/cIWQzIoWOvx0piZM0UpiHMhzHWW.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cIWQzIoWOvx0piZM0UpiHMhzHWW.jpg",
+      "title": "Matchstick Men",
+      "tmdb_id": 7270,
+      "tmdb_type": "movie",
+      "year": 2003
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81087583?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81087583?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/5mcc7J07f680Q88xeLClf5SIZtt.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5mcc7J07f680Q88xeLClf5SIZtt.jpg",
+      "first_seen": "2026-12-05",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "imdb_id": null,
+      "language": "es",
+      "last_seen": "2026-12-05",
+      "media_type": "tv",
+      "overview": "In the mythical town Macondo, seven generations of the Buendía family navigate love, oblivion and the inescapability of their past — and their fate.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4094658340676806/",
+      "poster_path": "/9zrvktj9JYQwQxZD4lAySfcYlmI.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9zrvktj9JYQwQxZD4lAySfcYlmI.jpg",
+      "title": "One Hundred Years of Solitude",
+      "tmdb_id": 207333,
+      "tmdb_type": "tv",
+      "year": 2024
+    },
     {
       "availability": [
         {
@@ -115,7 +357,7 @@
       ],
       "imdb_id": null,
       "language": "hi",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "media_type": "tv",
       "overview": "Panchayat is a comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh. Stuck between crazy villagers and a difficult village lifestyle Abhishek starts his job with the sole motivation of getting out of there as soon as possible, for which he even prepares for CAT.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4093139300828710/",
@@ -913,253 +1155,6 @@
       "tmdb_id": 308007,
       "tmdb_type": "tv",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Apple TV",
-          "provider_url": "https://tv.apple.com/us/show/servant/umc.cmc.4y25wuby7pck9o6vaubbbk7gb",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_apple_tv_page",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Apple TV",
-          "provider_url": "https://tv.apple.com/us/show/servant/umc.cmc.4y25wuby7pck9o6vaubbbk7gb",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_apple_tv_page",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/7nsRpSCYcDGLcDmFAISHC8zMQ0D.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/7nsRpSCYcDGLcDmFAISHC8zMQ0D.jpg",
-      "first_seen": "2026-11-26",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-11-26",
-      "media_type": "tv",
-      "overview": "A Philadelphia couple are in mourning after an unspeakable tragedy creates a rift in their marriage and opens the door for a mysterious force to enter their home.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4081569551985685/",
-      "poster_path": "/plsSSobmPSSz4hm8vYMXeIVkJJP.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/plsSSobmPSSz4hm8vYMXeIVkJJP.jpg",
-      "title": "Servant",
-      "tmdb_id": 88055,
-      "tmdb_type": "tv",
-      "year": 2019
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81749470?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81749470?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "first_seen": "2026-11-25",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ],
-      "imdb_id": "tt6611324",
-      "language": "en",
-      "last_seen": "2026-11-25",
-      "media_type": "movie",
-      "overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4079647095511264/",
-      "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "title": "Guarding Stars",
-      "tmdb_id": 1551025,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81350340?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81350340?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/lmUj6x9d8miPgcMxDkqQgTeiPJL.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/lmUj6x9d8miPgcMxDkqQgTeiPJL.jpg",
-      "first_seen": "2026-11-25",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": "tt5301942",
-      "language": "hi",
-      "last_seen": "2026-11-25",
-      "media_type": "movie",
-      "overview": "An ex-cricketer struggling to make ends meet, wants to fulfill his child's wish of getting an Indian jersey but in the process comes face to face with his heroic past and is forced to decide if he will rise to the occasion and become a symbol of hope or continue to live a life as a loser?",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4079000208909286/",
-      "poster_path": "/oH5AWyhNlx6kEzIhYPYltnLgnoG.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/oH5AWyhNlx6kEzIhYPYltnLgnoG.jpg",
-      "title": "Jersey",
-      "tmdb_id": 679018,
-      "tmdb_type": "movie",
-      "year": 2022
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81768820?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81768820?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/z6mnJhvFbAgM1UTL87NWjJLhK26.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/z6mnJhvFbAgM1UTL87NWjJLhK26.jpg",
-      "first_seen": "2026-11-23",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "imdb_id": null,
-      "language": "sv",
-      "last_seen": "2026-11-23",
-      "media_type": "tv",
-      "overview": "Following the brutal murder of two police officers, a tenacious detective reluctantly joins forces with his estranged ex-cop father to catch the killer.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4074468322695808/",
-      "poster_path": "/wSdrhB8NuTYuSsqbfiQA7izOYhw.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/wSdrhB8NuTYuSsqbfiQA7izOYhw.jpg",
-      "title": "Blood Sacrifice",
-      "tmdb_id": 303351,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80166185?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "flixboss_netflix_id",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80166185?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "flixboss_netflix_id",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/l0fNAHLOFReQJsxCOmGWvJDnimn.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/l0fNAHLOFReQJsxCOmGWvJDnimn.jpg",
-      "first_seen": "2026-11-21",
-      "genres": [
-        "Drama",
-        "Family",
-        "Comedy"
-      ],
-      "imdb_id": "tt5074352",
-      "language": "hi",
-      "last_seen": "2026-11-22",
-      "media_type": "movie",
-      "overview": "Dangal is an extraordinary true story based on the life of Mahavir Singh and his two daughters, Geeta and Babita Phogat. The film traces the inspirational journey of a father who trains his daughters to become world class wrestlers.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4071143173028323/",
-      "poster_path": "/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/cJRPOLEexI7qp2DKtFfCh7YaaUG.jpg",
-      "title": "Dangal",
-      "tmdb_id": 360814,
-      "tmdb_type": "movie",
-      "year": 2016
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80999070?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "flixboss_netflix_id",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80999070?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "flixboss_netflix_id",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/3spBT6tCcEJCBMDFEsFp83ueArg.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3spBT6tCcEJCBMDFEsFp83ueArg.jpg",
-      "first_seen": "2026-11-21",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "ko",
-      "last_seen": "2026-11-21",
-      "media_type": "tv",
-      "overview": "Park Jung-Woo is a prosecutor at Seoul Central District Prosecutors' Office. One day, he wakes up and finds himself in locked up at the police station. He has temporary amnesia. Park Jung-Woo is falsely accused and is sentenced to death. He must struggle to prove his innocence.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4070410956434878/",
-      "poster_path": "/qoFTJi6b5Q5eNOArLOTe1Hi1fui.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/qoFTJi6b5Q5eNOArLOTe1Hi1fui.jpg",
-      "title": "Defendant",
-      "tmdb_id": 68890,
-      "tmdb_type": "tv",
-      "year": 2017
     }
   ]
 }
