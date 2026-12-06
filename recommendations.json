@@ -1,9 +1,156 @@
 {
   "count": 30,
-  "generated_at": "2026-12-05T09:38:06.978118+08:00",
+  "generated_at": "2026-12-06T09:27:21.690064+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81495981?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/UiEpEAZqJjDhMLiTmiTyL2bNzh.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/UiEpEAZqJjDhMLiTmiTyL2bNzh.jpg",
+      "first_seen": "2026-12-06",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "ur",
+      "last_seen": "2026-12-06",
+      "media_type": "tv",
+      "overview": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4097257333750240/",
+      "poster_path": "/i48guVmXv43Ki3c4bIRwhomBWZm.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/i48guVmXv43Ki3c4bIRwhomBWZm.jpg",
+      "title": "All the Love Our Hearts Carry",
+      "tmdb_id": 233732,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81613903?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/uNvpN37f9HbvsDBQFhHU5m2EnVo.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/uNvpN37f9HbvsDBQFhHU5m2EnVo.jpg",
+      "first_seen": "2026-12-06",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-06",
+      "media_type": "tv",
+      "overview": "This psychological thriller follows two Navajo police officers, Leaphorn and Chee, in the 1970s Southwest as their search for clues in a grisly double murder case forces them to challenge their own spiritual beliefs and come to terms with the trauma of their pasts.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4096643240478316/",
+      "poster_path": "/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
+      "title": "Dark Winds",
+      "tmdb_id": 128904,
+      "tmdb_type": "tv",
+      "year": 2022
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81647888?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81647888?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+      "first_seen": "2026-12-06",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "hi",
+      "last_seen": "2026-12-06",
+      "media_type": "tv",
+      "overview": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4096257590516881/",
+      "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
+      "title": "O Saathi Re",
+      "tmdb_id": 281722,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+      "first_seen": "2026-12-06",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Action",
+        "Fantasy"
+      ],
+      "imdb_id": "tt16995302",
+      "language": "en",
+      "last_seen": "2026-12-06",
+      "media_type": "movie",
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4096247750517865/",
+      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "title": "The Man with the Bag",
+      "tmdb_id": 1137888,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -998,163 +1145,6 @@
       "tmdb_id": 502682,
       "tmdb_type": "movie",
       "year": 2018
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
-      "first_seen": "2026-11-27",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama"
-      ],
-      "imdb_id": "tt33318732",
-      "language": "ta",
-      "last_seen": "2026-11-27",
-      "media_type": "movie",
-      "overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4072467376229236/",
-      "poster_path": "/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
-      "title": "Jailer 2",
-      "tmdb_id": 1234139,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/nAHVbVYr2ZziJVXvlcNi7FOg3d3.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/nAHVbVYr2ZziJVXvlcNi7FOg3d3.jpg",
-      "first_seen": "2026-11-27",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdb_id": "tt0086230",
-      "language": "hi",
-      "last_seen": "2026-11-27",
-      "media_type": "movie",
-      "overview": "A head injury causes a woman to regress to childhood. Lost and confused, she is eventually befriended by a school teacher. A Hindi remake of the 1982 film \"Moondram Pirai\" by the same team.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4066078253534815/",
-      "poster_path": "/5XJpcUUM3uN2QyGJowL1awY4mTX.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/5XJpcUUM3uN2QyGJowL1awY4mTX.jpg",
-      "title": "Sadma",
-      "tmdb_id": 54357,
-      "tmdb_type": "movie",
-      "year": 1983
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81507921?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81507921?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
-      "first_seen": "2026-11-27",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Horror"
-      ],
-      "imdb_id": "tt1312221",
-      "language": "en",
-      "last_seen": "2026-11-27",
-      "media_type": "movie",
-      "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4083498515126122/",
-      "poster_path": "/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
-      "title": "Frankenstein",
-      "tmdb_id": 1062722,
-      "tmdb_type": "movie",
-      "year": 2025
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81681910?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81681910?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_netflix_page",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
-      "first_seen": "2026-11-26",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-02",
-      "media_type": "tv",
-      "overview": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4082301198579187/",
-      "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
-      "title": "The Altruists",
-      "tmdb_id": 308007,
-      "tmdb_type": "tv",
-      "year": 2026
     }
   ]
 }
