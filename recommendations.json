@@ -1,9 +1,92 @@
 {
   "count": 30,
-  "generated_at": "2026-12-06T09:27:21.690064+08:00",
+  "generated_at": "2026-12-07T09:26:30.121316+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82685003?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82685003?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "first_seen": "2026-12-07",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Crime",
+        "Action"
+      ],
+      "imdb_id": "tt38192494",
+      "language": "ta",
+      "last_seen": "2026-12-07",
+      "media_type": "movie",
+      "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4098730823602891/",
+      "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "title": "Scene",
+      "tmdb_id": 1402181,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81763933?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81763933?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
+      "first_seen": "2026-12-07",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "no",
+      "last_seen": "2026-12-07",
+      "media_type": "tv",
+      "overview": "A devoted team of medical professionals navigate personal struggles, political pressure and a risky new hire at an overwhelmed emergency room in Oslo.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4098462070296433/",
+      "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
+      "title": "Always on Call",
+      "tmdb_id": 338930,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -24,7 +107,7 @@
       ],
       "imdb_id": null,
       "language": "ur",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "media_type": "tv",
       "overview": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4097257333750240/",
@@ -1071,80 +1154,6 @@
       "tmdb_id": 1654566,
       "tmdb_type": "movie",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/uUWSjtMgt5hh73pB3GrNBv7FFLd.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uUWSjtMgt5hh73pB3GrNBv7FFLd.jpg",
-      "first_seen": "2026-11-27",
-      "genres": [
-        "Drama",
-        "Family"
-      ],
-      "imdb_id": "tt27866861",
-      "language": "hi",
-      "last_seen": "2026-11-27",
-      "media_type": "movie",
-      "overview": "'Sometimes life gives us a second chance,' and for Arjun settled in the USA in pursuit of The American Dream, it's an opportunity to rediscover and embrace precious relationships, especially with his daughter as they both try to navigate through whatever life throws at them. Whatever!",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4081189885356985/",
-      "poster_path": "/rqzv36dIy15ZdJvud02mYKKCRyT.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/rqzv36dIy15ZdJvud02mYKKCRyT.jpg",
-      "title": "I Want to Talk",
-      "tmdb_id": 1263031,
-      "tmdb_type": "movie",
-      "year": 2024
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/ut4V8JMXlj7L5qX8jSXbKMY6WT3.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/ut4V8JMXlj7L5qX8jSXbKMY6WT3.jpg",
-      "first_seen": "2026-11-27",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Drama"
-      ],
-      "imdb_id": "tt6857166",
-      "language": "en",
-      "last_seen": "2026-11-27",
-      "media_type": "movie",
-      "overview": "Four lifelong friends decide that their lives could change by becoming nasty and reading Fifty Shades of Grey in their monthly book club to get inspiration on how to handle sexual pleasure at an elderly age.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4074601559349151/",
-      "poster_path": "/6ORGBbOA45pfKQXvntPf46NoFGO.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/6ORGBbOA45pfKQXvntPf46NoFGO.jpg",
-      "title": "Book Club",
-      "tmdb_id": 502682,
-      "tmdb_type": "movie",
-      "year": 2018
     }
   ]
 }
