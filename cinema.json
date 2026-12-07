@@ -1,19 +1,20 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-06 via Shaw / Golden Village Singapore listings.",
+  "notes": "Verified screening in Singapore on 2026-12-07 via Shaw / Golden Village Singapore listings.",
   "source": "reviewer-collective",
   "titles": [
     {
       "genres": [
-        "Drama",
-        "History"
+        "Romance",
+        "Family",
+        "Drama"
       ],
-      "language": "English",
-      "overview": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-      "poster_path": "/sPID7NqwpNdSAEMhazCvidxxeNo.jpg",
-      "rating": 8.3,
-      "runtime_minutes": 128,
-      "title": "I Play Rocky",
-      "tmdb_id": 1286656,
+      "language": "Hindi",
+      "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
+      "poster_path": "/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
+      "rating": 5.4,
+      "runtime_minutes": 173,
+      "title": "Yeh Prem Mol Liya",
+      "tmdb_id": 1209723,
       "year": 2026
     },
     {
@@ -23,13 +24,13 @@
       "language": "Hindi",
       "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
       "poster_path": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
-      "rating": 6.0,
+      "rating": 4.5,
       "runtime_minutes": 172,
       "title": "Eetha",
       "tmdb_id": 1489396,
       "year": 2026
     }
   ],
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-07",
   "verified_via": "Shaw / Golden Village Singapore listings"
 }
