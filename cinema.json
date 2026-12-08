@@ -1,7 +1,20 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-07 via Shaw / Golden Village Singapore listings.",
+  "notes": "Verified screening in Singapore on 2026-12-08 via Shaw / Golden Village Singapore listings. Not listed: Above The Below (no Singapore cinema listing found).",
   "source": "reviewer-collective",
   "titles": [
+    {
+      "genres": [
+        "Drama"
+      ],
+      "language": "Hindi",
+      "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
+      "poster_path": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
+      "rating": 4.5,
+      "runtime_minutes": 172,
+      "title": "Eetha",
+      "tmdb_id": 1489396,
+      "year": 2026
+    },
     {
       "genres": [
         "Romance",
@@ -16,21 +29,8 @@
       "title": "Yeh Prem Mol Liya",
       "tmdb_id": 1209723,
       "year": 2026
-    },
-    {
-      "genres": [
-        "Drama"
-      ],
-      "language": "Hindi",
-      "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
-      "poster_path": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
-      "rating": 4.5,
-      "runtime_minutes": 172,
-      "title": "Eetha",
-      "tmdb_id": 1489396,
-      "year": 2026
     }
   ],
-  "verified_on": "2026-12-07",
+  "verified_on": "2026-12-08",
   "verified_via": "Shaw / Golden Village Singapore listings"
 }
