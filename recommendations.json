@@ -1,9 +1,173 @@
 {
   "count": 30,
-  "generated_at": "2026-12-07T09:26:30.121316+08:00",
+  "generated_at": "2026-12-08T09:26:02.280415+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81611855?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81611855?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/70RZX7kNjA0Qjn6HigB1oMvFJ8R.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/70RZX7kNjA0Qjn6HigB1oMvFJ8R.jpg",
+      "first_seen": "2026-12-08",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-08",
+      "media_type": "tv",
+      "overview": "In the early 1900s, a fiercely independent woman drives a rift between two brothers, igniting a saga that unfolds across two generations.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4100583350084305/",
+      "poster_path": "/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/axdUor6gLMTrrB1UF4Qfy0TTSyX.jpg",
+      "title": "East of Eden",
+      "tmdb_id": 258165,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81246107?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81246107?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/sulUXRukzh7WSK34y8mnaUcHo3y.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/sulUXRukzh7WSK34y8mnaUcHo3y.jpg",
+      "first_seen": "2026-12-08",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "imdb_id": "tt2172954",
+      "language": "en",
+      "last_seen": "2026-12-08",
+      "media_type": "movie",
+      "overview": "When her mother sends her on a quest to complete a teenage bucket list, a young woman uncovers family secrets, finds romance — and rediscovers herself.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4100372026772104/",
+      "poster_path": "/5fg98cVo7da7OIK45csdLSd4NaU.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5fg98cVo7da7OIK45csdLSd4NaU.jpg",
+      "title": "The Life List",
+      "tmdb_id": 1254786,
+      "tmdb_type": "movie",
+      "year": 2025
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81681911?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81681911?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/m8JTMj7jDMJFZAPP1ASmSi4gMWi.jpg",
+      "first_seen": "2026-12-08",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-08",
+      "media_type": "tv",
+      "overview": "The story of Sam Bankman-Fried and Caroline Ellison, two hyper-smart, ambitious young idealists who tried to remake the global financial system in the blink of an eye - before they were accused of stealing $8 billion and became Gen Z's own Bonnie & Clyde.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4100149986794308/",
+      "poster_path": "/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
+      "title": "The Altruists",
+      "tmdb_id": 308007,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/rmZh9TkQIZ9XfTjniUyLGIIACLG.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/rmZh9TkQIZ9XfTjniUyLGIIACLG.jpg",
+      "first_seen": "2026-12-08",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "hi",
+      "last_seen": "2026-12-08",
+      "media_type": "tv",
+      "overview": "Dhadakpur, the Belgium of Bihar, is on the cusp of celebrating 25 years of being crime free. But chaos strikes when a never-seen-before motorbike, that was purchased as a wedding gift gets stolen 7 days before the ceremony! The journey taken by the bride's family and ex-lover to find the Dupahiya forms the heart of this comedy, which explores the hopes and aspirations of simple people.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4099584170184223/",
+      "poster_path": "/9qxeUZGHNxCgaiM601VYnhJnZMh.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9qxeUZGHNxCgaiM601VYnhJnZMh.jpg",
+      "title": "Dupahiya",
+      "tmdb_id": 249755,
+      "tmdb_type": "tv",
+      "year": 2025
+    },
     {
       "availability": [
         {
@@ -1019,141 +1183,6 @@
       "tmdb_id": 265195,
       "tmdb_type": "movie",
       "year": 2014
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/7ZvPnE2ndqL1FjzXBqDad6J8nNs.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/7ZvPnE2ndqL1FjzXBqDad6J8nNs.jpg",
-      "first_seen": "2026-11-29",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": "tt31465096",
-      "language": "hi",
-      "last_seen": "2026-11-29",
-      "media_type": "movie",
-      "overview": "On the bustling streets of Mumbai, Rani and Jaydeep, reunited after ten years, rekindle their bittersweet school romance. Their love faces a major challenge as Jaydeep battles a life-threatening health crisis, pushing Rani into a desperate search for a kidney transplant. Amid uncertainty and emotional turmoil, their bond deepens and inspires hope and resilience. Their courage and love prove that miracles can happen even in the face of the impossible.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4086220404853933/",
-      "poster_path": "/6ppYof6zNdQimyEwhj2oaRBEiS0.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/6ppYof6zNdQimyEwhj2oaRBEiS0.jpg",
-      "title": "Courage",
-      "tmdb_id": 1425798,
-      "tmdb_type": "movie",
-      "year": 2025
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/eryhpwnyvEWnsDapQ9jwbam8itA.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/eryhpwnyvEWnsDapQ9jwbam8itA.jpg",
-      "first_seen": "2026-11-29",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": "tt2356180",
-      "language": "hi",
-      "last_seen": "2026-11-29",
-      "media_type": "movie",
-      "overview": "The true story of the \"Flying Sikh\" world champion runner and Olympian Milkha Singh who overcame the massacre of his family, civil war during the India-Pakistan partition, and homelessness to become one of India's most iconic athletes.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4085856004890373/",
-      "poster_path": "/bXywc0CEzS1fIshPWWi4V8A58U3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/bXywc0CEzS1fIshPWWi4V8A58U3.jpg",
-      "title": "Bhaag Milkha Bhaag",
-      "tmdb_id": 206324,
-      "tmdb_type": "movie",
-      "year": 2013
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/msUldjtEid6fPviCJi8M9zw73dP.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/msUldjtEid6fPviCJi8M9zw73dP.jpg",
-      "first_seen": "2026-11-28",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": "tt7618184",
-      "language": "hi",
-      "last_seen": "2026-11-28",
-      "media_type": "movie",
-      "overview": "The youngest son of a Muslim family settled in Benaras gets involved in terrorist activities, leading to a bomb blast massacre. His actions have an adverse effect on the family who are left to defend themselves as people who are innocent and not anti-nationals.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4084434578365849/",
-      "poster_path": "/2ylI1irPUIn0sz0f8I3Z2QtbJ24.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/2ylI1irPUIn0sz0f8I3Z2QtbJ24.jpg",
-      "title": "Mulk",
-      "tmdb_id": 526090,
-      "tmdb_type": "movie",
-      "year": 2018
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/40Ta26H37lc67c5HXjD8TyDo3CM.jpg",
-      "first_seen": "2026-11-27",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Drama"
-      ],
-      "imdb_id": "tt40856286",
-      "language": "hi",
-      "last_seen": "2026-11-27",
-      "media_type": "movie",
-      "overview": "A clueless slacker and his by-the-book best friend -- two men who can barely manage their own lives -- find the fate of the nation in their hands when they accidentally stumble into a terrorist conspiracy.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4081343902008250/",
-      "poster_path": "/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/y6S1EYJvM8r2kz11RmPa72XLe8S.jpg",
-      "title": "Vibe",
-      "tmdb_id": 1654566,
-      "tmdb_type": "movie",
-      "year": 2026
     }
   ]
 }
