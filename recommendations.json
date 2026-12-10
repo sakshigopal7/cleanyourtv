@@ -1,9 +1,51 @@
 {
   "count": 30,
-  "generated_at": "2026-12-09T09:25:21.278379+08:00",
+  "generated_at": "2026-12-10T09:26:04.107731+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81622757?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81622757?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "first_seen": "2026-12-10",
+      "genres": [
+        "Action & Adventure",
+        "Family",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-10",
+      "media_type": "tv",
+      "overview": "The life of Christ through the eyes of those who encountered him.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4102985469844093/",
+      "poster_path": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "title": "The Chosen",
+      "tmdb_id": 85077,
+      "tmdb_type": "tv",
+      "year": 2019
+    },
     {
       "availability": [
         {
@@ -1150,39 +1192,6 @@
       "tmdb_id": 848685,
       "tmdb_type": "movie",
       "year": 2022
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/dHnki2Dh6lbOtfksrh8H5lg08f5.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/dHnki2Dh6lbOtfksrh8H5lg08f5.jpg",
-      "first_seen": "2026-11-29",
-      "genres": [
-        "Drama",
-        "Thriller",
-        "Comedy"
-      ],
-      "imdb_id": "tt3011894",
-      "language": "es",
-      "last_seen": "2026-11-29",
-      "media_type": "movie",
-      "overview": "Injustice and the demands of the world can cause stress for many people. Some of them, however, explode. This includes a waitress serving a grouchy loan shark, an altercation between two motorists, an ill-fated wedding reception, and a wealthy businessman who tries to buy his family out of trouble.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4086280901514550/",
-      "poster_path": "/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg",
-      "title": "Wild Tales",
-      "tmdb_id": 265195,
-      "tmdb_type": "movie",
-      "year": 2014
     }
   ]
 }
