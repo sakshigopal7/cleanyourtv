@@ -1,9 +1,49 @@
 {
   "count": 30,
-  "generated_at": "2026-12-10T09:26:04.107731+08:00",
+  "generated_at": "2026-12-11T09:25:43.204297+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81074662?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81074662?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/f9gf70WfMM8wmDu86ivaTqPkyoH.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/f9gf70WfMM8wmDu86ivaTqPkyoH.jpg",
+      "first_seen": "2026-12-11",
+      "genres": [
+        "Documentary"
+      ],
+      "imdb_id": "tt13583144",
+      "language": "en",
+      "last_seen": "2026-12-11",
+      "media_type": "movie",
+      "overview": "They've built a movement out of minimalism. Longtime friends Joshua Fields Millburn and Ryan Nicodemus share how our lives can be better with less.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4104839359658704/",
+      "poster_path": "/1foXpKnMMAL1OzBrCS3CcwnHO7S.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/1foXpKnMMAL1OzBrCS3CcwnHO7S.jpg",
+      "title": "The Minimalists: Less Is Now",
+      "tmdb_id": 774054,
+      "tmdb_type": "movie",
+      "year": 2021
+    },
     {
       "availability": [
         {
@@ -1160,38 +1200,6 @@
       "tmdb_id": 87513,
       "tmdb_type": "movie",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
-      "first_seen": "2026-11-29",
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "imdb_id": "tt15006566",
-      "language": "fr",
-      "last_seen": "2026-11-29",
-      "media_type": "movie",
-      "overview": "Antoine and Olga, a French couple, have been living in a small village in Galicia for a long time. They practice eco-responsible agriculture and restore abandoned houses to facilitate repopulation. Everything should be idyllic except for their opposition to a wind turbine project that creates a serious conflict with their neighbors. The tension will rise to the point of irreparability.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4086395098169797/",
-      "poster_path": "/ytWMRYLlusyzMFFjyuFRY1liteR.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/ytWMRYLlusyzMFFjyuFRY1liteR.jpg",
-      "title": "The Beasts",
-      "tmdb_id": 848685,
-      "tmdb_type": "movie",
-      "year": 2022
     }
   ]
 }
