@@ -1,9 +1,124 @@
 {
   "count": 30,
-  "generated_at": "2026-12-11T09:25:43.204297+08:00",
+  "generated_at": "2026-12-12T09:30:22.657216+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81756630?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81756630?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "first_seen": "2026-12-12",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "pl",
+      "last_seen": "2026-12-12",
+      "media_type": "tv",
+      "overview": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4106461156163191/",
+      "poster_path": "/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+      "title": "The Riot",
+      "tmdb_id": 338215,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/m3m2wPu9Irw397jagBKFJrcobpx.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/m3m2wPu9Irw397jagBKFJrcobpx.jpg",
+      "first_seen": "2026-12-12",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-12",
+      "media_type": "tv",
+      "overview": "Before The Terminal List, Navy SEAL Ben Edwards finds himself entangled in the black operations side of the CIA. The deeper Ben goes into the 'gray', the harder it will become to not give himself over to his darker impulses. Every man has two wolves inside him – light and dark – fighting for control. Which wolf will Ben Edwards feed?",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4106063736202933/",
+      "poster_path": "/9mYeRoWguq5etbwJRdF8BXFKiF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9mYeRoWguq5etbwJRdF8BXFKiF.jpg",
+      "title": "The Terminal List: Dark Wolf",
+      "tmdb_id": 219760,
+      "tmdb_type": "tv",
+      "year": 2025
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/u4oRzOZ7tW23xJLRAfsZ3eCEGRg.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/u4oRzOZ7tW23xJLRAfsZ3eCEGRg.jpg",
+      "first_seen": "2026-12-12",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller",
+        "Music"
+      ],
+      "imdb_id": "tt0116950",
+      "language": "hi",
+      "last_seen": "2026-12-12",
+      "media_type": "movie",
+      "overview": "A realistic, hard-hitting portrayal of terrorism and youth in the Punjab after the 1984 riots.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4105666229576017/",
+      "poster_path": "/1gDubagNmgdSY98PMzU7PbAGUrJ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/1gDubagNmgdSY98PMzU7PbAGUrJ.jpg",
+      "title": "Maachis",
+      "tmdb_id": 21460,
+      "tmdb_type": "movie",
+      "year": 1996
+    },
     {
       "availability": [
         {
@@ -1082,124 +1197,6 @@
       "tmdb_id": 96677,
       "tmdb_type": "tv",
       "year": 2021
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83064751?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83064751?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5sBnZMT1aJ6cBvehKOzOOLdI6bz.jpg",
-      "first_seen": "2026-12-01",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "imdb_id": "tt44090278",
-      "language": "ta",
-      "last_seen": "2026-12-01",
-      "media_type": "movie",
-      "overview": "In 1986 Madras, a timid eight-year-old boy accidentally traps a feared gangster inside a deserted school toilet. As the gangster is forced to confront hunger, loneliness and his own vulnerability, an unlikely bond begins to grow between the two.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4088756584600315/",
-      "poster_path": "/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
-      "title": "Baththa",
-      "tmdb_id": 1515692,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81682935?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81682935?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "first_seen": "2026-11-30",
-      "genres": [
-        "Action & Adventure",
-        "Drama",
-        "Mystery",
-        "Crime"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-11-30",
-      "media_type": "tv",
-      "overview": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4088067731335867/",
-      "poster_path": "/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
-      "title": "Black Doves",
-      "tmdb_id": 225385,
-      "tmdb_type": "tv",
-      "year": 2024
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
-      "first_seen": "2026-11-30",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Crime",
-        "Drama"
-      ],
-      "imdb_id": "tt2012616",
-      "language": "en",
-      "last_seen": "2026-11-30",
-      "media_type": "movie",
-      "overview": "In 1970s Detroit, John Miller falls for a local gangster's girl and lands in prison for a crime he didn't commit. With his life ruined, Miller plots revenge against the man who took his girl away.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4088066584669315/",
-      "poster_path": "/rKws4iqKhrzWHVLHnwtMnCpEHhF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/rKws4iqKhrzWHVLHnwtMnCpEHhF.jpg",
-      "title": "Motor City",
-      "tmdb_id": 87513,
-      "tmdb_type": "movie",
-      "year": 2026
     }
   ]
 }
