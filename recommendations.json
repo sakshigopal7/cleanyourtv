@@ -1,9 +1,131 @@
 {
   "count": 30,
-  "generated_at": "2026-12-13T09:29:28.202215+08:00",
+  "generated_at": "2026-12-14T06:53:21.837617+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81737966?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81737966?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "first_seen": "2026-12-14",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-14",
+      "media_type": "tv",
+      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4109756825833624/",
+      "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "title": "Pride and Prejudice",
+      "tmdb_id": 288672,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83074116?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83074116?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "first_seen": "2026-12-14",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Mystery"
+      ],
+      "imdb_id": "tt27050858",
+      "language": "hi",
+      "last_seen": "2026-12-14",
+      "media_type": "movie",
+      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4109654969177143/",
+      "poster_path": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "title": "Drishyam: The Conclusion",
+      "tmdb_id": 1269325,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81987919?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81987919?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+      "first_seen": "2026-12-14",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "ko",
+      "last_seen": "2026-12-14",
+      "media_type": "tv",
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4109332882542685/",
+      "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "title": "Tantara",
+      "tmdb_id": 256726,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -33,7 +155,7 @@
       ],
       "imdb_id": "tt37593192",
       "language": "en",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "media_type": "movie",
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4108258645983442/",
@@ -1083,129 +1205,6 @@
       "tmdb_id": 413543,
       "tmdb_type": "movie",
       "year": 2016
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/70155573?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/70155573?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/xF4zSVyrOBO60Lwu2wDN0dBjEgk.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/xF4zSVyrOBO60Lwu2wDN0dBjEgk.jpg",
-      "first_seen": "2026-12-04",
-      "genres": [
-        "Comedy"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-04",
-      "media_type": "tv",
-      "overview": "Life’s good for deliveryman Doug Heffernan, until his newly widowed father-in-law, Arthur, moves in with him and his wife Carrie. Doug is no longer the king of his domain, and instead of having a big screen television in his recently renovated basement, he now has a crazy old man.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4093382180804422/",
-      "poster_path": "/vXs300Yvjy4Kr0iHgBtajHkYbAt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/vXs300Yvjy4Kr0iHgBtajHkYbAt.jpg",
-      "title": "The King of Queens",
-      "tmdb_id": 4238,
-      "tmdb_type": "tv",
-      "year": 1998
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/iZ8EtGAqKWZdRJPzWfFseNfVxjh.jpg",
-      "first_seen": "2026-12-04",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "hi",
-      "last_seen": "2026-12-05",
-      "media_type": "tv",
-      "overview": "Panchayat is a comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh. Stuck between crazy villagers and a difficult village lifestyle Abhishek starts his job with the sole motivation of getting out of there as soon as possible, for which he even prepares for CAT.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4093139300828710/",
-      "poster_path": "/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
-      "title": "Panchayat",
-      "tmdb_id": 101352,
-      "tmdb_type": "tv",
-      "year": 2020
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82813021?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82813021?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
-      "first_seen": "2026-12-03",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "imdb_id": "tt39139925",
-      "language": "hi",
-      "last_seen": "2026-12-03",
-      "media_type": "movie",
-      "overview": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4092258797583427/",
-      "poster_path": "/8AmKiSJCeQOze0YEW9LfVnGm9bp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/8AmKiSJCeQOze0YEW9LfVnGm9bp.jpg",
-      "title": "Dhurandhar: The Revenge",
-      "tmdb_id": 1582770,
-      "tmdb_type": "movie",
-      "year": 2026
     }
   ]
 }
