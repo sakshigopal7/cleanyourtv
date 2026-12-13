@@ -1,9 +1,215 @@
 {
   "count": 30,
-  "generated_at": "2026-12-12T09:30:22.657216+08:00",
+  "generated_at": "2026-12-13T09:29:28.202215+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81481306?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81481306?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "first_seen": "2026-12-13",
+      "genres": [
+        "Comedy"
+      ],
+      "imdb_id": "tt37593192",
+      "language": "en",
+      "last_seen": "2026-12-13",
+      "media_type": "movie",
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4108258645983442/",
+      "poster_path": "/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
+      "title": "Bad Day",
+      "tmdb_id": 1515392,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82023965?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82023965?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/2C15EiKyfLrWAWbjqpHvumgOtNk.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/2C15EiKyfLrWAWbjqpHvumgOtNk.jpg",
+      "first_seen": "2026-12-13",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "hi",
+      "last_seen": "2026-12-13",
+      "media_type": "tv",
+      "overview": "Chander feels an undeniable connection with Sudha. Years later, he builds a new life in the hills with Preeti, but memories of the past linger.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4107869336022373/",
+      "poster_path": "/1SbKjtoRKIpVQG5iYnumnfQIqhd.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/1SbKjtoRKIpVQG5iYnumnfQIqhd.jpg",
+      "title": "Musafir Cafe",
+      "tmdb_id": 313101,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81768821?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81768821?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/z6mnJhvFbAgM1UTL87NWjJLhK26.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/z6mnJhvFbAgM1UTL87NWjJLhK26.jpg",
+      "first_seen": "2026-12-13",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "imdb_id": null,
+      "language": "sv",
+      "last_seen": "2026-12-13",
+      "media_type": "tv",
+      "overview": "Following the brutal murder of two police officers, a tenacious detective reluctantly joins forces with his estranged ex-cop father to catch the killer.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4107838009358839/",
+      "poster_path": "/wSdrhB8NuTYuSsqbfiQA7izOYhw.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/wSdrhB8NuTYuSsqbfiQA7izOYhw.jpg",
+      "title": "Blood Sacrifice",
+      "tmdb_id": 303351,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82061938?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82061938?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "first_seen": "2026-12-13",
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Drama"
+      ],
+      "imdb_id": "tt38973703",
+      "language": "es",
+      "last_seen": "2026-12-13",
+      "media_type": "movie",
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4107804356028871/",
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "title": "Proxies",
+      "tmdb_id": 1623160,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/yxW0sz9kZS37g52JUp07kSdV1dv.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/yxW0sz9kZS37g52JUp07kSdV1dv.jpg",
+      "first_seen": "2026-12-13",
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Romance"
+      ],
+      "imdb_id": "tt1185420",
+      "language": "hi",
+      "last_seen": "2026-12-13",
+      "media_type": "movie",
+      "overview": "Two straight guys pretend to be a gay couple to secure a posh Miami apartment, but fall for their gorgeous roommate. Hilarity ensues as they strive to convince everyone of the ruse while secretly trying to win her heart.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4107205732755400/",
+      "poster_path": "/obwjlgNI2NFZupMuJBbKgH3IhQp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/obwjlgNI2NFZupMuJBbKgH3IhQp.jpg",
+      "title": "Dostana",
+      "tmdb_id": 14071,
+      "tmdb_type": "movie",
+      "year": 2008
+    },
     {
       "availability": [
         {
@@ -1000,203 +1206,6 @@
       "tmdb_id": 1582770,
       "tmdb_type": "movie",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/mjs5uEsujBVXu97I5eb5r6nLX0O.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mjs5uEsujBVXu97I5eb5r6nLX0O.jpg",
-      "first_seen": "2026-12-03",
-      "genres": [
-        "Drama",
-        "Music",
-        "Romance"
-      ],
-      "imdb_id": "tt0084532",
-      "language": "hi",
-      "last_seen": "2026-12-03",
-      "media_type": "movie",
-      "overview": "Manorama, the daughter of a rich, orthodox family is married off, leaving her childhood friend Deodhar and his secret love for her, in despair. When tragedy befalls her, and traditions seem unfair, Deodhar must fight for what's right.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4091696714306302/",
-      "poster_path": "/yseczqtwaxYNknHFNDyUzQ8awAh.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/yseczqtwaxYNknHFNDyUzQ8awAh.jpg",
-      "title": "Prem Rog",
-      "tmdb_id": 81253,
-      "tmdb_type": "movie",
-      "year": 1982
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82980714?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82980714?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/juUyC5Ku9oWOjSskvE0MVmeaUAD.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/juUyC5Ku9oWOjSskvE0MVmeaUAD.jpg",
-      "first_seen": "2026-12-03",
-      "genres": [
-        "Documentary"
-      ],
-      "imdb_id": "tt39646510",
-      "language": "en",
-      "last_seen": "2026-12-03",
-      "media_type": "movie",
-      "overview": "A cherished drive-thru worker receives the day's proceeds as her going-away gift when the community queues up to bid her farewell on her last day in Gainesville.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4091695510973089/",
-      "poster_path": "/ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg",
-      "title": "One Last Order",
-      "tmdb_id": 1655112,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82013700?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82013700?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "first_seen": "2026-12-02",
-      "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-02",
-      "media_type": "tv",
-      "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4090318634444110/",
-      "poster_path": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
-      "title": "The Hunting Wives",
-      "tmdb_id": 244447,
-      "tmdb_type": "tv",
-      "year": 2025
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83074116?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83074116?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "first_seen": "2026-12-01",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "imdb_id": "tt27050858",
-      "language": "hi",
-      "last_seen": "2026-12-02",
-      "media_type": "movie",
-      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4089724794503494/",
-      "poster_path": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "title": "Drishyam: The Conclusion",
-      "tmdb_id": 1269325,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80994082?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "tmdb_homepage",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80994082?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "tmdb_homepage",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
-      "first_seen": "2026-12-01",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdb_id": null,
-      "language": "fr",
-      "last_seen": "2026-12-01",
-      "media_type": "tv",
-      "overview": "Inspired by the adventures of Arsène Lupin, gentleman thief Assane Diop sets out to avenge his father for an injustice inflicted by a wealthy family.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4089573511185289/",
-      "poster_path": "/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/h6Z2oogE4mJk2uffdtIlLhb0EHx.jpg",
-      "title": "Lupin",
-      "tmdb_id": 96677,
-      "tmdb_type": "tv",
-      "year": 2021
     }
   ]
 }
