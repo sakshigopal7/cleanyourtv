@@ -1,9 +1,157 @@
 {
   "count": 30,
-  "generated_at": "2026-12-14T06:53:21.837617+08:00",
+  "generated_at": "2026-12-15T06:56:31.959646+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83156323?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83156323?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
+      "first_seen": "2026-12-15",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Thriller"
+      ],
+      "imdb_id": "tt49855692",
+      "language": "ta",
+      "last_seen": "2026-12-15",
+      "media_type": "movie",
+      "overview": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4111113709031269/",
+      "poster_path": "/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
+      "title": "John Doe",
+      "tmdb_id": 1655020,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/apCxL7HURoO80r3DFgbIrTtWl2w.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/apCxL7HURoO80r3DFgbIrTtWl2w.jpg",
+      "first_seen": "2026-12-15",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "imdb_id": "tt31015496",
+      "language": "hi",
+      "last_seen": "2026-12-15",
+      "media_type": "movie",
+      "overview": "In the late 1980s in the Himalayas, a man's life is turned upside down by a series of mysterious fires destroying his fruit orchards. As he struggles to stop the outbreaks, the escalating mystery forces him to confront not only the truth behind the blazes but also the long-hidden secrets of his family and his own past.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4110884002387573/",
+      "poster_path": "/xpFx3aG0CpK3CMo62BuUlqu5ySD.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xpFx3aG0CpK3CMo62BuUlqu5ySD.jpg",
+      "title": "The Fable",
+      "tmdb_id": 1234603,
+      "tmdb_type": "movie",
+      "year": 2025
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
+      "first_seen": "2026-12-15",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-15",
+      "media_type": "tv",
+      "overview": "Navy SEAL Commander James Reece turns to vengeance as he investigates the mysterious forces behind the murder of his entire platoon. Free from the military's command structure, Reece applies the lessons he's learned from nearly two decades of warfare to hunt down the people responsible.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4110566422419331/",
+      "poster_path": "/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
+      "title": "The Terminal List",
+      "tmdb_id": 120911,
+      "tmdb_type": "tv",
+      "year": 2022
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/3NhhdFlR5CHkX23Jl6RbYUoW62R.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/3NhhdFlR5CHkX23Jl6RbYUoW62R.jpg",
+      "first_seen": "2026-12-15",
+      "genres": [
+        "Music",
+        "Romance"
+      ],
+      "imdb_id": "tt0075653",
+      "language": "hi",
+      "last_seen": "2026-12-15",
+      "media_type": "movie",
+      "overview": "Dedicated to the memory of the great singers K. L. Saigal and Mukesh, this charming and unpretentious film offers a palate-cleansing change from the spicy “masala” epics that dominated its era, and features their superstar Amitabh Bachchan in a decidedly offbeat role.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4110306135778693/",
+      "poster_path": "/mHpgSe8MAGVGiHN9dwemRvow10N.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/mHpgSe8MAGVGiHN9dwemRvow10N.jpg",
+      "title": "Alaap",
+      "tmdb_id": 271915,
+      "tmdb_type": "movie",
+      "year": 1977
+    },
     {
       "availability": [
         {
@@ -1048,163 +1196,6 @@
       "tmdb_id": 294607,
       "tmdb_type": "tv",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "first_seen": "2026-12-05",
-      "genres": [
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-05",
-      "media_type": "tv",
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4094858067323500/",
-      "poster_path": "/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "title": "The Lord of the Rings: The Rings of Power",
-      "tmdb_id": 84773,
-      "tmdb_type": "tv",
-      "year": 2022
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/60031202?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/dewZeUnewFAZfia3rwGkx6c8kvM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/dewZeUnewFAZfia3rwGkx6c8kvM.jpg",
-      "first_seen": "2026-12-05",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Crime",
-        "Thriller"
-      ],
-      "imdb_id": "tt0325805",
-      "language": "en",
-      "last_seen": "2026-12-05",
-      "media_type": "movie",
-      "overview": "A phobic con artist and his protege are on the verge of pulling off a lucrative swindle when the con artist's teenage daughter arrives unexpectedly.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4094676514008322/",
-      "poster_path": "/cIWQzIoWOvx0piZM0UpiHMhzHWW.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/cIWQzIoWOvx0piZM0UpiHMhzHWW.jpg",
-      "title": "Matchstick Men",
-      "tmdb_id": 7270,
-      "tmdb_type": "movie",
-      "year": 2003
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81087583?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81087583?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/5mcc7J07f680Q88xeLClf5SIZtt.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/5mcc7J07f680Q88xeLClf5SIZtt.jpg",
-      "first_seen": "2026-12-05",
-      "genres": [
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "imdb_id": null,
-      "language": "es",
-      "last_seen": "2026-12-05",
-      "media_type": "tv",
-      "overview": "In the mythical town Macondo, seven generations of the Buendía family navigate love, oblivion and the inescapability of their past — and their fate.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4094658340676806/",
-      "poster_path": "/9zrvktj9JYQwQxZD4lAySfcYlmI.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/9zrvktj9JYQwQxZD4lAySfcYlmI.jpg",
-      "title": "One Hundred Years of Solitude",
-      "tmdb_id": 207333,
-      "tmdb_type": "tv",
-      "year": 2024
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80158042?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/80158042?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/d2plahqbICvNTAvhk2lM0HojJGG.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/d2plahqbICvNTAvhk2lM0HojJGG.jpg",
-      "first_seen": "2026-12-04",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "imdb_id": "tt5946128",
-      "language": "hi",
-      "last_seen": "2026-12-04",
-      "media_type": "movie",
-      "overview": "Kaira, a young girl, faces problems in her relationships. She meets Dr Jehangir, who helps her resolve her issues with her parents and get a new perspective on life, which leads to her following her passion and an improvement in her love life.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4094052494070724/",
-      "poster_path": "/oUg0N2isgZ5rrxdXnsemcKolfKZ.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/oUg0N2isgZ5rrxdXnsemcKolfKZ.jpg",
-      "title": "Dear Zindagi",
-      "tmdb_id": 413543,
-      "tmdb_type": "movie",
-      "year": 2016
     }
   ]
 }
