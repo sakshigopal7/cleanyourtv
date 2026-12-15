@@ -1,9 +1,155 @@
 {
   "count": 30,
-  "generated_at": "2026-12-15T06:56:31.959646+08:00",
+  "generated_at": "2026-12-16T06:56:37.056032+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/eRCQlvPGmrm6wciksedf1RDNhwM.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/eRCQlvPGmrm6wciksedf1RDNhwM.jpg",
+      "first_seen": "2026-12-16",
+      "genres": [
+        "Family",
+        "Comedy"
+      ],
+      "imdb_id": "tt20204886",
+      "language": "el",
+      "last_seen": "2026-12-16",
+      "media_type": "movie",
+      "overview": "Ex TV personality, Chris Masterman, becomes stranded in an Outback town outside Alice Springs. There, he teams up with 12-year-old Indigenous girl Charlie. The pair form an unlikely friendship and work together to rescue and rehabilitate orphaned joeys in the remote but stunning Outback community—an endeavour that proves to be life-changing for them both.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4112554712220502/",
+      "poster_path": "/cg7gDoDyxEEaQyo7kZbP7fi0jjp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cg7gDoDyxEEaQyo7kZbP7fi0jjp.jpg",
+      "title": "Kangaroo",
+      "tmdb_id": 1214028,
+      "tmdb_type": "movie",
+      "year": 2025
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
+      "first_seen": "2026-12-16",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-16",
+      "media_type": "tv",
+      "overview": "Fresh off gold at the 1960 Olympics, young boxer Muhammad Ali (then known as Cassius Clay) sets his sights on the Heavyweight Championship. Contending with newfound fame, self-doubt, family conflict and a politically charged America, the once-in-a-generation prodigy discovers his greatest opponent won't be in the ring, but in a society that isn't ready for him to become his own man.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4112488255560481/",
+      "poster_path": "/hu4jco5AOs8NSIctuc9KsRyuSg8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hu4jco5AOs8NSIctuc9KsRyuSg8.jpg",
+      "title": "The Greatest",
+      "tmdb_id": 258989,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/g5uP9JdlWktdBcaj5tZKpWbILqL.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/g5uP9JdlWktdBcaj5tZKpWbILqL.jpg",
+      "first_seen": "2026-12-16",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "imdb_id": "tt37049996",
+      "language": "ml",
+      "last_seen": "2026-12-16",
+      "media_type": "movie",
+      "overview": "A police officer being investigated for his role in a woman’s death rushes to save his son from her vengeful father.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4111899265619380/",
+      "poster_path": "/ko4cEKcBHcCNbGok2YxnlD4u16N.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/ko4cEKcBHcCNbGok2YxnlD4u16N.jpg",
+      "title": "Valathu Vashathe Kallan",
+      "tmdb_id": 1427822,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Apple TV",
+          "provider_url": "https://tv.apple.com/us/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified_live_apple_tv_page",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Apple TV",
+          "provider_url": "https://tv.apple.com/us/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified_live_apple_tv_page",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
+      "first_seen": "2026-12-16",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-16",
+      "media_type": "tv",
+      "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4111671238975516/",
+      "poster_path": "/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+      "title": "Stick",
+      "tmdb_id": 248830,
+      "tmdb_type": "tv",
+      "year": 2025
+    },
     {
       "availability": [
         {
@@ -1025,175 +1171,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
       "title": "O Saathi Re",
       "tmdb_id": 281722,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
-      "first_seen": "2026-12-06",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Action",
-        "Fantasy"
-      ],
-      "imdb_id": "tt16995302",
-      "language": "en",
-      "last_seen": "2026-12-06",
-      "media_type": "movie",
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4096247750517865/",
-      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "title": "The Man with the Bag",
-      "tmdb_id": 1137888,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81708404?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81708404?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/4CtOMphAmfHJ6cztlAYjkdStkHP.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/4CtOMphAmfHJ6cztlAYjkdStkHP.jpg",
-      "first_seen": "2026-12-05",
-      "genres": [
-        "Action & Adventure",
-        "Crime",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-05",
-      "media_type": "tv",
-      "overview": "As drugs flood the streets of '90s Britain, a team of civil servants is thrust undercover to topple the gangs behind it.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4095637400578900/",
-      "poster_path": "/eYYTgBtsvvA3fC1feyvoqv0G9Gl.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/eYYTgBtsvvA3fC1feyvoqv0G9Gl.jpg",
-      "title": "Legends",
-      "tmdb_id": 262280,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81446288?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81446288?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "first_seen": "2026-12-05",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-05",
-      "media_type": "tv",
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4095247267284580/",
-      "poster_path": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "title": "FROM",
-      "tmdb_id": 124364,
-      "tmdb_type": "tv",
-      "year": 2022
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81696435?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81696435?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-      "first_seen": "2026-12-05",
-      "genres": [
-        "War & Politics",
-        "Drama",
-        "Crime"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-05",
-      "media_type": "tv",
-      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4095001090642531/",
-      "poster_path": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "title": "Trinity",
-      "tmdb_id": 294607,
       "tmdb_type": "tv",
       "year": 2026
     }
