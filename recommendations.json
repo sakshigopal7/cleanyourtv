@@ -1,9 +1,93 @@
 {
   "count": 30,
-  "generated_at": "2026-12-16T06:56:37.056032+08:00",
+  "generated_at": "2026-12-17T06:57:10.807787+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/439423?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/439423?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
+      "first_seen": "2026-12-17",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdb_id": "tt0112857",
+      "language": "en",
+      "last_seen": "2026-12-17",
+      "media_type": "movie",
+      "overview": "In late 1940s Los Angeles, Easy Rawlins is an unemployed black World War II veteran with few job prospects. At a bar, Easy meets DeWitt Albright, a mysterious white man looking for someone to investigate the disappearance of a missing white woman named Daphne Monet, who he suspects is hiding out in one of the city's black jazz clubs. Strapped for money and facing house payments, Easy takes the job, but soon finds himself in over his head.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4114015595407747/",
+      "poster_path": "/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
+      "title": "Devil in a Blue Dress",
+      "tmdb_id": 8512,
+      "tmdb_type": "movie",
+      "year": 1995
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81734814?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81734814?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/kgZFECKytirVvmIbWF6slEoWZng.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/kgZFECKytirVvmIbWF6slEoWZng.jpg",
+      "first_seen": "2026-12-17",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "imdb_id": "tt39667834",
+      "language": "hi",
+      "last_seen": "2026-12-17",
+      "media_type": "movie",
+      "overview": "Through four bite-sized yet emotionally resonant films, the anthology once again explores lust, love, relationships, and repressed desire, offering fresh perspectives on intimacy, longing, and human connection in all their complexity.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4113980602077913/",
+      "poster_path": "/cLA83DD1qMEBwbRIYXf29RKjMja.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/cLA83DD1qMEBwbRIYXf29RKjMja.jpg",
+      "title": "Lust Stories 3",
+      "tmdb_id": 1451944,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1098,79 +1182,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/i48guVmXv43Ki3c4bIRwhomBWZm.jpg",
       "title": "All the Love Our Hearts Carry",
       "tmdb_id": 233732,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81613903?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/uNvpN37f9HbvsDBQFhHU5m2EnVo.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uNvpN37f9HbvsDBQFhHU5m2EnVo.jpg",
-      "first_seen": "2026-12-06",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-06",
-      "media_type": "tv",
-      "overview": "This psychological thriller follows two Navajo police officers, Leaphorn and Chee, in the 1970s Southwest as their search for clues in a grisly double murder case forces them to challenge their own spiritual beliefs and come to terms with the trauma of their pasts.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4096643240478316/",
-      "poster_path": "/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
-      "title": "Dark Winds",
-      "tmdb_id": 128904,
-      "tmdb_type": "tv",
-      "year": 2022
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81647888?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81647888?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
-      "first_seen": "2026-12-06",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "hi",
-      "last_seen": "2026-12-06",
-      "media_type": "tv",
-      "overview": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4096257590516881/",
-      "poster_path": "/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-      "title": "O Saathi Re",
-      "tmdb_id": 281722,
       "tmdb_type": "tv",
       "year": 2026
     }
