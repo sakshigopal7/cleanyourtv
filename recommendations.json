@@ -1,9 +1,162 @@
 {
   "count": 30,
-  "generated_at": "2026-12-17T06:57:10.807787+08:00",
+  "generated_at": "2026-12-18T06:57:16.439772+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81254224?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81254224?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/iYqoT9VBGdGTuLl3cjfbG7ZXDkP.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/iYqoT9VBGdGTuLl3cjfbG7ZXDkP.jpg",
+      "first_seen": "2026-12-18",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "imdb_id": "tt11464826",
+      "language": "en",
+      "last_seen": "2026-12-18",
+      "media_type": "movie",
+      "overview": "This documentary-drama hybrid explores the dangerous human impact of social networking, with tech experts sounding the alarm on their own creations.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4114876838654956/",
+      "poster_path": "/jcaM6V2tCtu6iMHDsGLBUbaYgYp.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/jcaM6V2tCtu6iMHDsGLBUbaYgYp.jpg",
+      "title": "The Social Dilemma",
+      "tmdb_id": 656690,
+      "tmdb_type": "movie",
+      "year": 2020
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82087625?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82087625?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "first_seen": "2026-12-18",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": "tt38884617",
+      "language": "en",
+      "last_seen": "2026-12-18",
+      "media_type": "movie",
+      "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4114723348670305/",
+      "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "title": "Give Me Some Sugah",
+      "tmdb_id": 1559982,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/kevz644AEhhVmJvAj77ewxDe2EW.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/kevz644AEhhVmJvAj77ewxDe2EW.jpg",
+      "first_seen": "2026-12-18",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "imdb_id": "tt0214841",
+      "language": "hi",
+      "last_seen": "2026-12-18",
+      "media_type": "movie",
+      "overview": "Ravi Verma is killed by his wife Kamini in a plot to steal his family's wealth and property. He is reborn as Monty, a popular singer exploited by a crude businessman. When Monty hears Ravi's favorite tune, memories of his previous life and violent death resurface. With the help of his fiancee Tina, Monty seeks revenge against his murderer and  restoration of the Verma family.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4114629952012978/",
+      "poster_path": "/hetcyXaRfZPXAInkltGtlNHAJof.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hetcyXaRfZPXAInkltGtlNHAJof.jpg",
+      "title": "Karz",
+      "tmdb_id": 23715,
+      "tmdb_type": "movie",
+      "year": 1980
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81647888?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81647888?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+      "first_seen": "2026-12-18",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "hi",
+      "last_seen": "2026-12-18",
+      "media_type": "tv",
+      "overview": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4114312072044766/",
+      "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
+      "title": "O Saathi Re",
+      "tmdb_id": 281722,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1027,161 +1180,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/hiX70sXdvEPVE11QqmLuaX16gdh.jpg",
       "title": "The Altruists",
       "tmdb_id": 308007,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/rmZh9TkQIZ9XfTjniUyLGIIACLG.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/rmZh9TkQIZ9XfTjniUyLGIIACLG.jpg",
-      "first_seen": "2026-12-08",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "hi",
-      "last_seen": "2026-12-08",
-      "media_type": "tv",
-      "overview": "Dhadakpur, the Belgium of Bihar, is on the cusp of celebrating 25 years of being crime free. But chaos strikes when a never-seen-before motorbike, that was purchased as a wedding gift gets stolen 7 days before the ceremony! The journey taken by the bride's family and ex-lover to find the Dupahiya forms the heart of this comedy, which explores the hopes and aspirations of simple people.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4099584170184223/",
-      "poster_path": "/9qxeUZGHNxCgaiM601VYnhJnZMh.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/9qxeUZGHNxCgaiM601VYnhJnZMh.jpg",
-      "title": "Dupahiya",
-      "tmdb_id": 249755,
-      "tmdb_type": "tv",
-      "year": 2025
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82685003?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82685003?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
-      "first_seen": "2026-12-07",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Crime",
-        "Action"
-      ],
-      "imdb_id": "tt38192494",
-      "language": "ta",
-      "last_seen": "2026-12-07",
-      "media_type": "movie",
-      "overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4098730823602891/",
-      "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "title": "Scene",
-      "tmdb_id": 1402181,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81763933?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81763933?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
-      "first_seen": "2026-12-07",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "no",
-      "last_seen": "2026-12-07",
-      "media_type": "tv",
-      "overview": "A devoted team of medical professionals navigate personal struggles, political pressure and a risky new hire at an overwhelmed emergency room in Oslo.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4098462070296433/",
-      "poster_path": "/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-      "title": "Always on Call",
-      "tmdb_id": 338930,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81495981?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/UiEpEAZqJjDhMLiTmiTyL2bNzh.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/UiEpEAZqJjDhMLiTmiTyL2bNzh.jpg",
-      "first_seen": "2026-12-06",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "ur",
-      "last_seen": "2026-12-07",
-      "media_type": "tv",
-      "overview": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4097257333750240/",
-      "poster_path": "/i48guVmXv43Ki3c4bIRwhomBWZm.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/i48guVmXv43Ki3c4bIRwhomBWZm.jpg",
-      "title": "All the Love Our Hearts Carry",
-      "tmdb_id": 233732,
       "tmdb_type": "tv",
       "year": 2026
     }
