@@ -1,5 +1,5 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-20 via cinemaonline.sg Singapore listings; cinemaonline.sg Singapore listings (Shaw Theatres / Golden Village); wecinemas.sg Singapore listings (Shaw Theatres / Golden Village).",
+  "notes": "Verified screening in Singapore on 2026-12-21 via cinemaonline.sg Singapore listings (Shaw Theatres / Golden Village); wecinemas.sg Singapore listings (Shaw Theatres / Golden Village).",
   "source": "reviewer-collective",
   "titles": [
     {
@@ -11,7 +11,7 @@
       "language": "English",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
       "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "rating": 6.7,
+      "rating": 6.6,
       "runtime_minutes": 152,
       "title": "Avengers: Doomsday",
       "tmdb_id": 1003596,
@@ -20,18 +20,18 @@
     {
       "genres": [
         "Science Fiction",
-        "Adventure"
+        "Drama"
       ],
       "language": "English",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
       "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-      "rating": 7.3,
+      "rating": 7.4,
       "runtime_minutes": 151,
       "title": "Dune: Part Three",
       "tmdb_id": 1170608,
       "year": 2026
     }
   ],
-  "verified_on": "2026-12-20",
-  "verified_via": "cinemaonline.sg Singapore listings; cinemaonline.sg Singapore listings (Shaw Theatres / Golden Village); wecinemas.sg Singapore listings (Shaw Theatres / Golden Village)"
+  "verified_on": "2026-12-21",
+  "verified_via": "cinemaonline.sg Singapore listings (Shaw Theatres / Golden Village); wecinemas.sg Singapore listings (Shaw Theatres / Golden Village)"
 }
