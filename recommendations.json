@@ -1,9 +1,91 @@
 {
   "count": 30,
-  "generated_at": "2026-12-20T06:58:28.918033+08:00",
+  "generated_at": "2026-12-21T06:58:23.881500+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81907559?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81907559?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "netflix_live_page_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "first_seen": "2026-12-21",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "imdb_id": "tt39396318",
+      "language": "sv",
+      "last_seen": "2026-12-21",
+      "media_type": "movie",
+      "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4118918031584170/",
+      "poster_path": "/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
+      "title": "Permafrost",
+      "tmdb_id": 1625106,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/7PR1Mxyr3dfj76qav3JjrLHl0V.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7PR1Mxyr3dfj76qav3JjrLHl0V.jpg",
+      "first_seen": "2026-12-21",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "imdb_id": null,
+      "language": "hi",
+      "last_seen": "2026-12-21",
+      "media_type": "tv",
+      "overview": "Bae, billionaire fashionista is disowned by her ultra-rich family, owing to a salacious scandal and for the first time in her life, has to fend for herself. On this journey, she overcomes stereotypes and discovers who she really is.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4118478981628075/",
+      "poster_path": "/kxXWYWTZ6EsO2HO5eQTbFlnbuLE.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/kxXWYWTZ6EsO2HO5eQTbFlnbuLE.jpg",
+      "title": "Call Me Bae",
+      "tmdb_id": 238108,
+      "tmdb_type": "tv",
+      "year": 2024
+    },
     {
       "availability": [
         {
@@ -33,7 +115,7 @@
       ],
       "imdb_id": "tt39646510",
       "language": "en",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "media_type": "movie",
       "overview": "A Gainesville, Florida icon who built a 37-year legacy of joy from a burger drive-thru discovers how much she meant to her community.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4118455004963806/",
@@ -1106,80 +1188,6 @@
       "tmdb_id": 219760,
       "tmdb_type": "tv",
       "year": 2025
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/u4oRzOZ7tW23xJLRAfsZ3eCEGRg.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/u4oRzOZ7tW23xJLRAfsZ3eCEGRg.jpg",
-      "first_seen": "2026-12-12",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller",
-        "Music"
-      ],
-      "imdb_id": "tt0116950",
-      "language": "hi",
-      "last_seen": "2026-12-12",
-      "media_type": "movie",
-      "overview": "A realistic, hard-hitting portrayal of terrorism and youth in the Punjab after the 1984 riots.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4105666229576017/",
-      "poster_path": "/1gDubagNmgdSY98PMzU7PbAGUrJ.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/1gDubagNmgdSY98PMzU7PbAGUrJ.jpg",
-      "title": "Maachis",
-      "tmdb_id": 21460,
-      "tmdb_type": "movie",
-      "year": 1996
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81074662?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81074662?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/f9gf70WfMM8wmDu86ivaTqPkyoH.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/f9gf70WfMM8wmDu86ivaTqPkyoH.jpg",
-      "first_seen": "2026-12-11",
-      "genres": [
-        "Documentary"
-      ],
-      "imdb_id": "tt13583144",
-      "language": "en",
-      "last_seen": "2026-12-11",
-      "media_type": "movie",
-      "overview": "They've built a movement out of minimalism. Longtime friends Joshua Fields Millburn and Ryan Nicodemus share how our lives can be better with less.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4104839359658704/",
-      "poster_path": "/1foXpKnMMAL1OzBrCS3CcwnHO7S.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/1foXpKnMMAL1OzBrCS3CcwnHO7S.jpg",
-      "title": "The Minimalists: Less Is Now",
-      "tmdb_id": 774054,
-      "tmdb_type": "movie",
-      "year": 2021
     }
   ]
 }
