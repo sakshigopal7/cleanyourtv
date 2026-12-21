@@ -1,9 +1,50 @@
 {
   "count": 30,
-  "generated_at": "2026-12-21T06:58:23.881500+08:00",
+  "generated_at": "2026-12-22T06:58:20.451548+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mU7l9UaEItxHbg2YBNs0sHjoFVY.jpg",
+      "first_seen": "2026-12-22",
+      "genres": [
+        "Drama",
+        "War & Politics"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-22",
+      "media_type": "tv",
+      "overview": "Cruz Manuelos, a rough-around-the-edges but passionate young Marine, is recruited to join the CIA's Lioness Engagement Team to help bring down a terrorist organization from within. Joe, the station chief of the Lioness program, is tasked with training, managing and leading her female undercover operatives.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4121095241366449/",
+      "poster_path": "/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rzpHPSEgPTpRs8EHbygwsOw7jC0.jpg",
+      "title": "Lioness",
+      "tmdb_id": 113962,
+      "tmdb_type": "tv",
+      "year": 2023
+    },
     {
       "availability": [
         {
@@ -1147,47 +1188,6 @@
       "tmdb_id": 338215,
       "tmdb_type": "tv",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/m3m2wPu9Irw397jagBKFJrcobpx.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/m3m2wPu9Irw397jagBKFJrcobpx.jpg",
-      "first_seen": "2026-12-12",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-12",
-      "media_type": "tv",
-      "overview": "Before The Terminal List, Navy SEAL Ben Edwards finds himself entangled in the black operations side of the CIA. The deeper Ben goes into the 'gray', the harder it will become to not give himself over to his darker impulses. Every man has two wolves inside him – light and dark – fighting for control. Which wolf will Ben Edwards feed?",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4106063736202933/",
-      "poster_path": "/9mYeRoWguq5etbwJRdF8BXFKiF.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/9mYeRoWguq5etbwJRdF8BXFKiF.jpg",
-      "title": "The Terminal List: Dark Wolf",
-      "tmdb_id": 219760,
-      "tmdb_type": "tv",
-      "year": 2025
     }
   ]
 }
