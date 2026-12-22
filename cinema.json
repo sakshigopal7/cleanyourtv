@@ -1,5 +1,5 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-22 via cinemaonline.sg Singapore listings (Golden Village); cinemaonline.sg Singapore listings (Shaw Theatres / Golden Village); wecinemas.sg Singapore listings (Shaw Theatres / Golden Village).",
+  "notes": "Verified screening in Singapore on 2026-12-23 via cinemaonline.sg Singapore listings; cinemaonline.sg Singapore listings (Shaw Theatres / Golden Village).",
   "source": "reviewer-collective",
   "titles": [
     {
@@ -9,7 +9,7 @@
       "language": "Hindi",
       "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
       "poster_path": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
-      "rating": 6.0,
+      "rating": 6.7,
       "runtime_minutes": 172,
       "title": "Eetha",
       "tmdb_id": 1489396,
@@ -31,6 +31,6 @@
       "year": 2026
     }
   ],
-  "verified_on": "2026-12-22",
-  "verified_via": "cinemaonline.sg Singapore listings (Golden Village); cinemaonline.sg Singapore listings (Shaw Theatres / Golden Village); wecinemas.sg Singapore listings (Shaw Theatres / Golden Village)"
+  "verified_on": "2026-12-23",
+  "verified_via": "cinemaonline.sg Singapore listings; cinemaonline.sg Singapore listings (Shaw Theatres / Golden Village)"
 }
