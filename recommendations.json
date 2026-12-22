@@ -1,9 +1,132 @@
 {
   "count": 30,
-  "generated_at": "2026-12-22T06:58:20.451548+08:00",
+  "generated_at": "2026-12-23T06:54:35.245693+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/80047616?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/80047616?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/i8Q2Ei2dPliMLgPWYhRTxIDzh7r.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/i8Q2Ei2dPliMLgPWYhRTxIDzh7r.jpg",
+      "first_seen": "2026-12-23",
+      "genres": [
+        "Comedy"
+      ],
+      "imdb_id": "tt2361509",
+      "language": "en",
+      "last_seen": "2026-12-23",
+      "media_type": "movie",
+      "overview": "70-year-old widower Ben Whittaker has discovered that retirement isn't all it's cracked up to be. Seizing an opportunity to get back in the game, he becomes a senior intern at an online fashion site, founded and run by Jules Ostin.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4122353587907281/",
+      "poster_path": "/rdWkIocdGPEPn9no4wKwQ9LmlY.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rdWkIocdGPEPn9no4wKwQ9LmlY.jpg",
+      "title": "The Intern",
+      "tmdb_id": 257211,
+      "tmdb_type": "movie",
+      "year": 2015
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82006530?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82006530?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/wfjR6aPCa2NTnNye4fiKJvXoAJJ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/wfjR6aPCa2NTnNye4fiKJvXoAJJ.jpg",
+      "first_seen": "2026-12-23",
+      "genres": [
+        "Documentary"
+      ],
+      "imdb_id": "tt32165461",
+      "language": "en",
+      "last_seen": "2026-12-23",
+      "media_type": "movie",
+      "overview": "Follow the daily lives of several quilters inside the sewing room at South Central Correctional Center, a Level 5 maximum-security prison in a small town two hours south of St. Louis, MO. From design to completion, the men reveal their struggles, triumphs, and sense of pride in creating something beautiful in this windowless, sacred space deep within the prison walls.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4122351194574187/",
+      "poster_path": "/p9JmWt7PKX7Tbop6tyxhNWXu917.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/p9JmWt7PKX7Tbop6tyxhNWXu917.jpg",
+      "title": "The Quilters",
+      "tmdb_id": 1284878,
+      "tmdb_type": "movie",
+      "year": 2024
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81756797?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81756797?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+      "first_seen": "2026-12-23",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "imdb_id": "tt18270542",
+      "language": "en",
+      "last_seen": "2026-12-23",
+      "media_type": "movie",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4121970051278968/",
+      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "title": "Ray Gunn",
+      "tmdb_id": 940009,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1062,130 +1185,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w342/wSdrhB8NuTYuSsqbfiQA7izOYhw.jpg",
       "title": "Blood Sacrifice",
       "tmdb_id": 303351,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82061938?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82061938?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "first_seen": "2026-12-13",
-      "genres": [
-        "Mystery",
-        "Thriller",
-        "Drama"
-      ],
-      "imdb_id": "tt38973703",
-      "language": "es",
-      "last_seen": "2026-12-13",
-      "media_type": "movie",
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4107804356028871/",
-      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "title": "Proxies",
-      "tmdb_id": 1623160,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/yxW0sz9kZS37g52JUp07kSdV1dv.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/yxW0sz9kZS37g52JUp07kSdV1dv.jpg",
-      "first_seen": "2026-12-13",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Romance"
-      ],
-      "imdb_id": "tt1185420",
-      "language": "hi",
-      "last_seen": "2026-12-13",
-      "media_type": "movie",
-      "overview": "Two straight guys pretend to be a gay couple to secure a posh Miami apartment, but fall for their gorgeous roommate. Hilarity ensues as they strive to convince everyone of the ruse while secretly trying to win her heart.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4107205732755400/",
-      "poster_path": "/obwjlgNI2NFZupMuJBbKgH3IhQp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/obwjlgNI2NFZupMuJBbKgH3IhQp.jpg",
-      "title": "Dostana",
-      "tmdb_id": 14071,
-      "tmdb_type": "movie",
-      "year": 2008
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81756630?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81756630?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-      "first_seen": "2026-12-12",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "pl",
-      "last_seen": "2026-12-12",
-      "media_type": "tv",
-      "overview": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4106461156163191/",
-      "poster_path": "/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "title": "The Riot",
-      "tmdb_id": 338215,
       "tmdb_type": "tv",
       "year": 2026
     }
