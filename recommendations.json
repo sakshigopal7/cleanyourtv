@@ -1,9 +1,156 @@
 {
   "count": 30,
-  "generated_at": "2026-12-23T06:54:35.245693+08:00",
+  "generated_at": "2026-12-24T06:54:18.771350+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+      "first_seen": "2026-12-24",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "imdb_id": "tt32261958",
+      "language": "en",
+      "last_seen": "2026-12-24",
+      "media_type": "movie",
+      "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4123992541076719/",
+      "poster_path": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+      "title": "Verity",
+      "tmdb_id": 1283515,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81786740?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81786740?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "agent_verified",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "first_seen": "2026-12-24",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "imdb_id": "tt38354266",
+      "language": "hi",
+      "last_seen": "2026-12-24",
+      "media_type": "movie",
+      "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4123755691100404/",
+      "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "title": "Chor Nikal Ke Bhaga 2",
+      "tmdb_id": 1417487,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "first_seen": "2026-12-24",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "imdb_id": "tt14849194",
+      "language": "en",
+      "last_seen": "2026-12-24",
+      "media_type": "movie",
+      "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4123317817810858/",
+      "poster_path": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+      "title": "The Holdovers",
+      "tmdb_id": 840430,
+      "tmdb_type": "movie",
+      "year": 2023
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/lKf7lPVLElvDwrw7lDNEKxgrIHN.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/lKf7lPVLElvDwrw7lDNEKxgrIHN.jpg",
+      "first_seen": "2026-12-24",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "imdb_id": "tt48085981",
+      "language": "mr",
+      "last_seen": "2026-12-24",
+      "media_type": "movie",
+      "overview": "The story explores the emotional bond and generational gap between a devoted, elderly retired postmaster.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4123205024488804/",
+      "poster_path": "/84u5d9FxRTVA5HFVMXBLGYuOwPb.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/84u5d9FxRTVA5HFVMXBLGYuOwPb.jpg",
+      "title": "Aadi Anant",
+      "tmdb_id": 1825111,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1024,168 +1171,6 @@
       "title": "Drishyam: The Conclusion",
       "tmdb_id": 1269325,
       "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81987919?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81987919?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-      "first_seen": "2026-12-14",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "ko",
-      "last_seen": "2026-12-14",
-      "media_type": "tv",
-      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4109332882542685/",
-      "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "title": "Tantara",
-      "tmdb_id": 256726,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81481306?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81481306?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "first_seen": "2026-12-13",
-      "genres": [
-        "Comedy"
-      ],
-      "imdb_id": "tt37593192",
-      "language": "en",
-      "last_seen": "2026-12-14",
-      "media_type": "movie",
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4108258645983442/",
-      "poster_path": "/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/sWtEGYtjxdWnStGDObst0QQK7Ij.jpg",
-      "title": "Bad Day",
-      "tmdb_id": 1515392,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82023965?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/82023965?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/2C15EiKyfLrWAWbjqpHvumgOtNk.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/2C15EiKyfLrWAWbjqpHvumgOtNk.jpg",
-      "first_seen": "2026-12-13",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "hi",
-      "last_seen": "2026-12-13",
-      "media_type": "tv",
-      "overview": "Chander feels an undeniable connection with Sudha. Years later, he builds a new life in the hills with Preeti, but memories of the past linger.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4107869336022373/",
-      "poster_path": "/1SbKjtoRKIpVQG5iYnumnfQIqhd.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/1SbKjtoRKIpVQG5iYnumnfQIqhd.jpg",
-      "title": "Musafir Cafe",
-      "tmdb_id": 313101,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81768821?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81768821?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/z6mnJhvFbAgM1UTL87NWjJLhK26.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/z6mnJhvFbAgM1UTL87NWjJLhK26.jpg",
-      "first_seen": "2026-12-13",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "imdb_id": null,
-      "language": "sv",
-      "last_seen": "2026-12-13",
-      "media_type": "tv",
-      "overview": "Following the brutal murder of two police officers, a tenacious detective reluctantly joins forces with his estranged ex-cop father to catch the killer.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4107838009358839/",
-      "poster_path": "/wSdrhB8NuTYuSsqbfiQA7izOYhw.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/wSdrhB8NuTYuSsqbfiQA7izOYhw.jpg",
-      "title": "Blood Sacrifice",
-      "tmdb_id": 303351,
-      "tmdb_type": "tv",
       "year": 2026
     }
   ]
