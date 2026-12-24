@@ -1,36 +1,39 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-24 via cinemaonline.sg Singapore listings; wecinemas.sg Shaw Theatres Lido listing; Golden Village Singapore.",
+  "notes": "Verified screening in Singapore on 2026-12-25 via cinemaonline.sg Singapore listings; cinemaonline.sg Singapore listings; wecinemas.sg Shaw Theatres Lido listing.",
   "source": "reviewer-collective",
   "titles": [
     {
       "genres": [
-        "Drama"
+        "Action",
+        "Thriller"
       ],
       "language": "Hindi",
-      "overview": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
-      "poster_path": "/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
-      "rating": 6.5,
-      "runtime_minutes": 172,
-      "title": "Eetha",
-      "tmdb_id": 1489396,
+      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "rating": 8.2,
+      "runtime_minutes": 197,
+      "title": "King",
+      "tmdb_id": 1145110,
       "year": 2026
     },
     {
       "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "Drama",
+        "Thriller",
+        "Comedy",
+        "Crime",
+        "Action"
       ],
-      "language": "English",
-      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-      "rating": 6.6,
-      "runtime_minutes": 152,
-      "title": "Avengers: Doomsday",
-      "tmdb_id": 1003596,
+      "language": "Malayalam",
+      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+      "poster_path": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "rating": 0,
+      "runtime_minutes": 180,
+      "title": "Athimanoharam",
+      "tmdb_id": 1504729,
       "year": 2026
     }
   ],
-  "verified_on": "2026-12-24",
-  "verified_via": "cinemaonline.sg Singapore listings; wecinemas.sg Shaw Theatres Lido listing; Golden Village Singapore"
+  "verified_on": "2026-12-25",
+  "verified_via": "cinemaonline.sg Singapore listings; cinemaonline.sg Singapore listings; wecinemas.sg Shaw Theatres Lido listing"
 }
