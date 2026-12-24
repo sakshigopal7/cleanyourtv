@@ -1,9 +1,49 @@
 {
   "count": 30,
-  "generated_at": "2026-12-24T06:54:18.771350+08:00",
+  "generated_at": "2026-12-25T06:57:11.329237+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81677071?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81677071?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+      "first_seen": "2026-12-25",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "es",
+      "last_seen": "2026-12-25",
+      "media_type": "tv",
+      "overview": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4124976454311661/",
+      "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+      "title": "The December Breeze",
+      "tmdb_id": 340516,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1129,48 +1169,6 @@
       "title": "Pride and Prejudice",
       "tmdb_id": 288672,
       "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83074116?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83074116?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
-      "first_seen": "2026-12-14",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Mystery"
-      ],
-      "imdb_id": "tt27050858",
-      "language": "hi",
-      "last_seen": "2026-12-14",
-      "media_type": "movie",
-      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4109654969177143/",
-      "poster_path": "/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
-      "title": "Drishyam: The Conclusion",
-      "tmdb_id": 1269325,
-      "tmdb_type": "movie",
       "year": 2026
     }
   ]
