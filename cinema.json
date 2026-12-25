@@ -1,5 +1,5 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-25 via cinemaonline.sg Singapore listings; cinemaonline.sg Singapore listings; wecinemas.sg Shaw Theatres Lido listing.",
+  "notes": "Verified screening in Singapore on 2026-12-26 via cinemaonline.sg Singapore listings.",
   "source": "reviewer-collective",
   "titles": [
     {
@@ -10,7 +10,7 @@
       "language": "Hindi",
       "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
       "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "rating": 8.2,
+      "rating": 7.2,
       "runtime_minutes": 197,
       "title": "King",
       "tmdb_id": 1145110,
@@ -27,13 +27,13 @@
       "language": "Malayalam",
       "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
       "poster_path": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
-      "rating": 0,
+      "rating": 7.0,
       "runtime_minutes": 180,
       "title": "Athimanoharam",
       "tmdb_id": 1504729,
       "year": 2026
     }
   ],
-  "verified_on": "2026-12-25",
-  "verified_via": "cinemaonline.sg Singapore listings; cinemaonline.sg Singapore listings; wecinemas.sg Shaw Theatres Lido listing"
+  "verified_on": "2026-12-26",
+  "verified_via": "cinemaonline.sg Singapore listings"
 }
