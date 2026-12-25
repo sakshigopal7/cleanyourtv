@@ -1,9 +1,165 @@
 {
   "count": 30,
-  "generated_at": "2026-12-25T06:57:11.329237+08:00",
+  "generated_at": "2026-12-26T06:53:50.154106+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81739540?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81739540?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/gcLh20gTCsYQIBS73sFzxKRa65m.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/gcLh20gTCsYQIBS73sFzxKRa65m.jpg",
+      "first_seen": "2026-12-26",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "imdb_id": "tt33244550",
+      "language": "es",
+      "last_seen": "2026-12-26",
+      "media_type": "movie",
+      "overview": "After a heart transplant, Manuel feels a personality shift and explores his donor's life, leading him to meet the widowed Vale and her community.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4126912500784723/",
+      "poster_path": "/gvKobzhmQ5bmkSw87YzkWYuAXFJ.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/gvKobzhmQ5bmkSw87YzkWYuAXFJ.jpg",
+      "title": "The Heart Knows",
+      "tmdb_id": 1327766,
+      "tmdb_type": "movie",
+      "year": 2025
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Apple TV",
+          "provider_url": "https://tv.apple.com/show/umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Apple TV",
+          "provider_url": "https://tv.apple.com/show/umc.cmc.4cfsq1juke72zutv5xp0pw3rj",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
+      "first_seen": "2026-12-26",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-26",
+      "media_type": "tv",
+      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4126796664129640/",
+      "poster_path": "/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "title": "Nocturne",
+      "tmdb_id": 292741,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/jZ9lWWCnV5gBRe29PpzEXNgf8i8.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/jZ9lWWCnV5gBRe29PpzEXNgf8i8.jpg",
+      "first_seen": "2026-12-26",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": "tt0315983",
+      "language": "en",
+      "last_seen": "2026-12-26",
+      "media_type": "movie",
+      "overview": "Behrani, an Iranian immigrant buys a California bungalow, thinking he can fix it up, sell it again, and make enough money to send his son to college. However, the house is the legal property of former drug addict Kathy. After losing the house in an unfair legal dispute with the county, she is left with nowhere to go. Wanting her house back, she hires a lawyer and befriends a police officer. Neither Kathy nor Behrani have broken the law, so they find themselves involved in a difficult moral dilemma.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4126612844148022/",
+      "poster_path": "/hLxSOukLfC4j5pNbdE7lqaw8KgL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hLxSOukLfC4j5pNbdE7lqaw8KgL.jpg",
+      "title": "House of Sand and Fog",
+      "tmdb_id": 11093,
+      "tmdb_type": "movie",
+      "year": 2003
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82054606?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82054606?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "first_seen": "2026-12-26",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "imdb_id": "tt36408401",
+      "language": "en",
+      "last_seen": "2026-12-26",
+      "media_type": "movie",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4125908347551805/",
+      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "tmdb_id": 1457866,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1023,152 +1179,6 @@
       "title": "John Doe",
       "tmdb_id": 1655020,
       "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/apCxL7HURoO80r3DFgbIrTtWl2w.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/apCxL7HURoO80r3DFgbIrTtWl2w.jpg",
-      "first_seen": "2026-12-15",
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Mystery"
-      ],
-      "imdb_id": "tt31015496",
-      "language": "hi",
-      "last_seen": "2026-12-15",
-      "media_type": "movie",
-      "overview": "In the late 1980s in the Himalayas, a man's life is turned upside down by a series of mysterious fires destroying his fruit orchards. As he struggles to stop the outbreaks, the escalating mystery forces him to confront not only the truth behind the blazes but also the long-hidden secrets of his family and his own past.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4110884002387573/",
-      "poster_path": "/xpFx3aG0CpK3CMo62BuUlqu5ySD.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/xpFx3aG0CpK3CMo62BuUlqu5ySD.jpg",
-      "title": "The Fable",
-      "tmdb_id": 1234603,
-      "tmdb_type": "movie",
-      "year": 2025
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/2qS2LGqsAyT1NEDeIj24Hp2IR10.jpg",
-      "first_seen": "2026-12-15",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-15",
-      "media_type": "tv",
-      "overview": "Navy SEAL Commander James Reece turns to vengeance as he investigates the mysterious forces behind the murder of his entire platoon. Free from the military's command structure, Reece applies the lessons he's learned from nearly two decades of warfare to hunt down the people responsible.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4110566422419331/",
-      "poster_path": "/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/xyFAzP7RKK8cARCSalIZ9A9T0jV.jpg",
-      "title": "The Terminal List",
-      "tmdb_id": 120911,
-      "tmdb_type": "tv",
-      "year": 2022
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/3NhhdFlR5CHkX23Jl6RbYUoW62R.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/3NhhdFlR5CHkX23Jl6RbYUoW62R.jpg",
-      "first_seen": "2026-12-15",
-      "genres": [
-        "Music",
-        "Romance"
-      ],
-      "imdb_id": "tt0075653",
-      "language": "hi",
-      "last_seen": "2026-12-15",
-      "media_type": "movie",
-      "overview": "Dedicated to the memory of the great singers K. L. Saigal and Mukesh, this charming and unpretentious film offers a palate-cleansing change from the spicy “masala” epics that dominated its era, and features their superstar Amitabh Bachchan in a decidedly offbeat role.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4110306135778693/",
-      "poster_path": "/mHpgSe8MAGVGiHN9dwemRvow10N.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/mHpgSe8MAGVGiHN9dwemRvow10N.jpg",
-      "title": "Alaap",
-      "tmdb_id": 271915,
-      "tmdb_type": "movie",
-      "year": 1977
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81737966?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81737966?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "first_seen": "2026-12-14",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-14",
-      "media_type": "tv",
-      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4109756825833624/",
-      "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-      "title": "Pride and Prejudice",
-      "tmdb_id": 288672,
-      "tmdb_type": "tv",
       "year": 2026
     }
   ]
