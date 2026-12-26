@@ -1,9 +1,50 @@
 {
   "count": 30,
-  "generated_at": "2026-12-26T06:53:50.154106+08:00",
+  "generated_at": "2026-12-27T06:55:22.377453+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82925778?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82925778?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "tmdb_homepage",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "first_seen": "2026-12-27",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-27",
+      "media_type": "tv",
+      "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4128270480648925/",
+      "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+      "title": "The Murder of JonBenét Ramsey",
+      "tmdb_id": 270596,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1138,48 +1179,6 @@
       "tmdb_id": 248830,
       "tmdb_type": "tv",
       "year": 2025
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83156323?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/83156323?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/phqVN0jRiLT8PqYc7TUqQ6HrGBx.jpg",
-      "first_seen": "2026-12-15",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Thriller"
-      ],
-      "imdb_id": "tt49855692",
-      "language": "ta",
-      "last_seen": "2026-12-15",
-      "media_type": "movie",
-      "overview": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4111113709031269/",
-      "poster_path": "/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg",
-      "title": "John Doe",
-      "tmdb_id": 1655020,
-      "tmdb_type": "movie",
-      "year": 2026
     }
   ]
 }
