@@ -1,9 +1,166 @@
 {
   "count": 30,
-  "generated_at": "2026-12-27T06:55:22.377453+08:00",
+  "generated_at": "2026-12-28T06:54:01.350186+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/ftWFF6CgMXEmnVa7pI6XhDgjPkk.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/ftWFF6CgMXEmnVa7pI6XhDgjPkk.jpg",
+      "first_seen": "2026-12-28",
+      "genres": [
+        "Drama"
+      ],
+      "imdb_id": "tt9123066",
+      "language": "hi",
+      "last_seen": "2026-12-28",
+      "media_type": "movie",
+      "overview": "The 2002 NatWest Final was more than a cricketing victory for India. It was a moment when a nation found its voice, and a young girl found the courage to speak her truth.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4129844000491573/",
+      "poster_path": "/aKPfPohFekQdwBkmW5dXTtkKMDb.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/aKPfPohFekQdwBkmW5dXTtkKMDb.jpg",
+      "title": "Doosra",
+      "tmdb_id": 1794929,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81994052?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_netflix_link",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/81994052?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_netflix_link",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/7lprnGJoCmYKaD0Bk5ujodb6YDB.jpg",
+      "first_seen": "2026-12-28",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "imdb_id": "tt33044571",
+      "language": "te",
+      "last_seen": "2026-12-28",
+      "media_type": "movie",
+      "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4129838403825466/",
+      "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "title": "Aakasamlo Oka Tara",
+      "tmdb_id": 1322273,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83192182?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_netflix_link",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/83192182?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_netflix_link",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
+      "first_seen": "2026-12-28",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Mystery",
+        "Action"
+      ],
+      "imdb_id": "tt44090225",
+      "language": "ml",
+      "last_seen": "2026-12-28",
+      "media_type": "movie",
+      "overview": "Madhu, a school bus driver in Kochi, whose peaceful life takes an unexpected turn when the Kerala Police reopen a 23-year-old cold case involving a missing girl.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4128742387268401/",
+      "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
+      "title": "Hail Mary",
+      "tmdb_id": 1704200,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Amazon Prime Video",
+          "provider_url": "https://app.primevideo.com/",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "prime_home_fallback",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/qIjyBgsMDbpeEO3CJx7vxVn4KO8.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/qIjyBgsMDbpeEO3CJx7vxVn4KO8.jpg",
+      "first_seen": "2026-12-28",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "imdb_id": "tt8623904",
+      "language": "en",
+      "last_seen": "2026-12-28",
+      "media_type": "movie",
+      "overview": "Kate is a young woman who has a habit of making bad decisions, and her last date with disaster occurs after she accepts work as Santa's elf for a department store. However, after she meets Tom there, her life takes a new turn.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4128632660612707/",
+      "poster_path": "/kDEjffiKgjuGo2DRzsqfjvW0CQh.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/kDEjffiKgjuGo2DRzsqfjvW0CQh.jpg",
+      "title": "Last Christmas",
+      "tmdb_id": 549053,
+      "tmdb_type": "movie",
+      "year": 2019
+    },
     {
       "availability": [
         {
@@ -34,7 +191,7 @@
       ],
       "imdb_id": null,
       "language": "en",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "media_type": "tv",
       "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4128270480648925/",
@@ -1033,152 +1190,6 @@
       "tmdb_id": 1451944,
       "tmdb_type": "movie",
       "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/eRCQlvPGmrm6wciksedf1RDNhwM.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/eRCQlvPGmrm6wciksedf1RDNhwM.jpg",
-      "first_seen": "2026-12-16",
-      "genres": [
-        "Family",
-        "Comedy"
-      ],
-      "imdb_id": "tt20204886",
-      "language": "el",
-      "last_seen": "2026-12-16",
-      "media_type": "movie",
-      "overview": "Ex TV personality, Chris Masterman, becomes stranded in an Outback town outside Alice Springs. There, he teams up with 12-year-old Indigenous girl Charlie. The pair form an unlikely friendship and work together to rescue and rehabilitate orphaned joeys in the remote but stunning Outback community—an endeavour that proves to be life-changing for them both.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4112554712220502/",
-      "poster_path": "/cg7gDoDyxEEaQyo7kZbP7fi0jjp.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/cg7gDoDyxEEaQyo7kZbP7fi0jjp.jpg",
-      "title": "Kangaroo",
-      "tmdb_id": 1214028,
-      "tmdb_type": "movie",
-      "year": 2025
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg",
-      "first_seen": "2026-12-16",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-16",
-      "media_type": "tv",
-      "overview": "Fresh off gold at the 1960 Olympics, young boxer Muhammad Ali (then known as Cassius Clay) sets his sights on the Heavyweight Championship. Contending with newfound fame, self-doubt, family conflict and a politically charged America, the once-in-a-generation prodigy discovers his greatest opponent won't be in the ring, but in a society that isn't ready for him to become his own man.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4112488255560481/",
-      "poster_path": "/hu4jco5AOs8NSIctuc9KsRyuSg8.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/hu4jco5AOs8NSIctuc9KsRyuSg8.jpg",
-      "title": "The Greatest",
-      "tmdb_id": 258989,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "IN",
-          "provider": "Amazon Prime Video",
-          "provider_url": "https://app.primevideo.com/",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "prime_home_fallback",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/g5uP9JdlWktdBcaj5tZKpWbILqL.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/g5uP9JdlWktdBcaj5tZKpWbILqL.jpg",
-      "first_seen": "2026-12-16",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "imdb_id": "tt37049996",
-      "language": "ml",
-      "last_seen": "2026-12-16",
-      "media_type": "movie",
-      "overview": "A police officer being investigated for his role in a woman’s death rushes to save his son from her vengeful father.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4111899265619380/",
-      "poster_path": "/ko4cEKcBHcCNbGok2YxnlD4u16N.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/ko4cEKcBHcCNbGok2YxnlD4u16N.jpg",
-      "title": "Valathu Vashathe Kallan",
-      "tmdb_id": 1427822,
-      "tmdb_type": "movie",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Apple TV",
-          "provider_url": "https://tv.apple.com/us/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_apple_tv_page",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Apple TV",
-          "provider_url": "https://tv.apple.com/us/show/stick/umc.cmc.52w04zy67tiv11p8xvbc57wmc",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "agent_verified_live_apple_tv_page",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
-      "first_seen": "2026-12-16",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "en",
-      "last_seen": "2026-12-16",
-      "media_type": "tv",
-      "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4111671238975516/",
-      "poster_path": "/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-      "title": "Stick",
-      "tmdb_id": 248830,
-      "tmdb_type": "tv",
-      "year": 2025
     }
   ]
 }
