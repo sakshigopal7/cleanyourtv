@@ -1,5 +1,5 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-27 via cinemaonline.sg Singapore listings.",
+  "notes": "Verified screening in Singapore on 2026-12-28 via cinemaonline.sg Singapore listings.",
   "source": "reviewer-collective",
   "titles": [
     {
@@ -8,9 +8,9 @@
         "Thriller"
       ],
       "language": "Hindi",
-      "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-      "poster_path": "/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
-      "rating": 6.6,
+      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "rating": 5.9,
       "runtime_minutes": 197,
       "title": "King",
       "tmdb_id": 1145110,
@@ -32,6 +32,6 @@
       "year": 2026
     }
   ],
-  "verified_on": "2026-12-27",
+  "verified_on": "2026-12-28",
   "verified_via": "cinemaonline.sg Singapore listings"
 }
