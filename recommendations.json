@@ -1,9 +1,50 @@
 {
   "count": 30,
-  "generated_at": "2026-12-28T06:54:01.350186+08:00",
+  "generated_at": "2026-12-29T06:54:28.471723+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82013700?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_netflix_link",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Netflix",
+          "provider_url": "https://www.netflix.com/title/82013700?source=30",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_netflix_link",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "first_seen": "2026-12-29",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-29",
+      "media_type": "tv",
+      "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4131376693671637/",
+      "poster_path": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
+      "title": "The Hunting Wives",
+      "tmdb_id": 244447,
+      "tmdb_type": "tv",
+      "year": 2025
+    },
     {
       "availability": [
         {
@@ -24,7 +65,7 @@
       ],
       "imdb_id": "tt9123066",
       "language": "hi",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "media_type": "movie",
       "overview": "The 2002 NatWest Final was more than a cricketing victory for India. It was a moment when a nation found its voice, and a young girl found the courage to speak her truth.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4129844000491573/",
@@ -65,7 +106,7 @@
       ],
       "imdb_id": "tt33044571",
       "language": "te",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "media_type": "movie",
       "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
       "post_url": "https://facebook.com/groups/1744693935673270/permalink/4129838403825466/",
@@ -1149,47 +1190,6 @@
       "tmdb_id": 8512,
       "tmdb_type": "movie",
       "year": 1995
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81734814?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81734814?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/kgZFECKytirVvmIbWF6slEoWZng.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/kgZFECKytirVvmIbWF6slEoWZng.jpg",
-      "first_seen": "2026-12-17",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "imdb_id": "tt39667834",
-      "language": "hi",
-      "last_seen": "2026-12-17",
-      "media_type": "movie",
-      "overview": "Through four bite-sized yet emotionally resonant films, the anthology once again explores lust, love, relationships, and repressed desire, offering fresh perspectives on intimacy, longing, and human connection in all their complexity.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4113980602077913/",
-      "poster_path": "/cLA83DD1qMEBwbRIYXf29RKjMja.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/cLA83DD1qMEBwbRIYXf29RKjMja.jpg",
-      "title": "Lust Stories 3",
-      "tmdb_id": 1451944,
-      "tmdb_type": "movie",
-      "year": 2026
     }
   ]
 }
