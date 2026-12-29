@@ -1,9 +1,92 @@
 {
   "count": 30,
-  "generated_at": "2026-12-29T06:54:28.471723+08:00",
+  "generated_at": "2026-12-30T06:54:51.960804+08:00",
   "source": "reviewer-collective",
   "source_group_id": "1744693935673270",
   "titles": [
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Apple TV",
+          "provider_url": "https://tv.apple.com/us/movie/mayday/umc.cmc.shin43vzfoz3h4ggx41z8rf",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_apple_tv_link",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Apple TV",
+          "provider_url": "https://tv.apple.com/us/movie/mayday/umc.cmc.shin43vzfoz3h4ggx41z8rf",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_apple_tv_link",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "first_seen": "2026-12-30",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "imdb_id": "tt28014327",
+      "language": "en",
+      "last_seen": "2026-12-30",
+      "media_type": "movie",
+      "overview": "When a U.S. Navy pilot on a top-secret mission during the Cold War gets trapped behind enemy lines, his only chance at survival is to form an alliance with an eccentric ex-KGB agent.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4132717680204205/",
+      "poster_path": "/hVXjX1jLZ1ljFSNGXpjJfbTUOa7.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/hVXjX1jLZ1ljFSNGXpjJfbTUOa7.jpg",
+      "title": "Mayday",
+      "tmdb_id": 1137844,
+      "tmdb_type": "movie",
+      "year": 2026
+    },
+    {
+      "availability": [
+        {
+          "country": "SG",
+          "provider": "Apple TV",
+          "provider_url": "https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_apple_tv_link",
+          "vpn_label": null
+        },
+        {
+          "country": "IN",
+          "provider": "Apple TV",
+          "provider_url": "https://tv.apple.com/us/show/12-12-12/umc.cmc.2xeasogpeiwbaegczytrdg1uh",
+          "requires_vpn": null,
+          "type": "sub",
+          "url_source": "web_search_apple_tv_link",
+          "vpn_label": null
+        }
+      ],
+      "backdrop_path": "/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "backdrop_url": "https://image.tmdb.org/t/p/w780/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
+      "first_seen": "2026-12-30",
+      "genres": [
+        "Action & Adventure",
+        "Crime",
+        "Drama"
+      ],
+      "imdb_id": null,
+      "language": "en",
+      "last_seen": "2026-12-30",
+      "media_type": "tv",
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4132303903578916/",
+      "poster_path": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w342/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "title": "12 12 12",
+      "tmdb_id": 254630,
+      "tmdb_type": "tv",
+      "year": 2026
+    },
     {
       "availability": [
         {
@@ -1107,89 +1190,6 @@
       "tmdb_id": 23715,
       "tmdb_type": "movie",
       "year": 1980
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81647888?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/81647888?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
-      "first_seen": "2026-12-18",
-      "genres": [
-        "Drama"
-      ],
-      "imdb_id": null,
-      "language": "hi",
-      "last_seen": "2026-12-18",
-      "media_type": "tv",
-      "overview": "When Karan finds out his wife Roshni is having an affair, he devotes himself to helping her thrive — even as it destroys him.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4114312072044766/",
-      "poster_path": "/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/bTewWqNPNLq8kZEkrmnjRKsTMHX.jpg",
-      "title": "O Saathi Re",
-      "tmdb_id": 281722,
-      "tmdb_type": "tv",
-      "year": 2026
-    },
-    {
-      "availability": [
-        {
-          "country": "SG",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/439423?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        },
-        {
-          "country": "IN",
-          "provider": "Netflix",
-          "provider_url": "https://www.netflix.com/title/439423?source=30",
-          "requires_vpn": null,
-          "type": "sub",
-          "url_source": "netflix_live_page_verified",
-          "vpn_label": null
-        }
-      ],
-      "backdrop_path": "/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
-      "backdrop_url": "https://image.tmdb.org/t/p/w780/n6SFCz0OsyZ800ZSlaD5WpNmqCj.jpg",
-      "first_seen": "2026-12-17",
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "imdb_id": "tt0112857",
-      "language": "en",
-      "last_seen": "2026-12-17",
-      "media_type": "movie",
-      "overview": "In late 1940s Los Angeles, Easy Rawlins is an unemployed black World War II veteran with few job prospects. At a bar, Easy meets DeWitt Albright, a mysterious white man looking for someone to investigate the disappearance of a missing white woman named Daphne Monet, who he suspects is hiding out in one of the city's black jazz clubs. Strapped for money and facing house payments, Easy takes the job, but soon finds himself in over his head.",
-      "post_url": "https://facebook.com/groups/1744693935673270/permalink/4114015595407747/",
-      "poster_path": "/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
-      "poster_url": "https://image.tmdb.org/t/p/w342/5lcJhwKGavLbPva17QkTBhLfqEk.jpg",
-      "title": "Devil in a Blue Dress",
-      "tmdb_id": 8512,
-      "tmdb_type": "movie",
-      "year": 1995
     }
   ]
 }
