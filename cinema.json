@@ -1,20 +1,22 @@
 {
-  "notes": "Verified screening in Singapore on 2026-12-29 via cinemaonline.sg Singapore listings.",
+  "notes": "Verified screening in Singapore on 2026-12-30 via cinemaonline.sg Singapore listings.",
   "source": "reviewer-collective",
   "titles": [
     {
       "genres": [
-        "Fantasy",
-        "Romance",
-        "Drama"
+        "Drama",
+        "Thriller",
+        "Comedy",
+        "Crime",
+        "Action"
       ],
-      "language": "Tamil",
-      "overview": "In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.",
-      "poster_path": "/19F2dNaN0eE41OGT5h8eUtM528l.jpg",
-      "rating": 10.0,
-      "runtime_minutes": 159,
-      "title": "Irandu Vaanam",
-      "tmdb_id": 1318314,
+      "language": "Malayalam",
+      "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+      "poster_path": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+      "rating": 7.0,
+      "runtime_minutes": 180,
+      "title": "Athimanoharam",
+      "tmdb_id": 1504729,
       "year": 2026
     },
     {
@@ -25,13 +27,13 @@
       "language": "Hindi",
       "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
       "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "rating": 5.9,
+      "rating": 5.7,
       "runtime_minutes": 197,
       "title": "King",
       "tmdb_id": 1145110,
       "year": 2026
     }
   ],
-  "verified_on": "2026-12-29",
+  "verified_on": "2026-12-30",
   "verified_via": "cinemaonline.sg Singapore listings"
 }
